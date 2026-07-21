@@ -1,0 +1,53 @@
+---
+title: Open the Console
+description: Browse traces, monitor plugin health, and start analyzing Agent runs
+---
+
+# Open the Console
+
+Once your plugin is connected, the [Trace console](https://hootrix.com/app) is where you observe Agent behavior — browse runs, check metrics, and drill into failures.
+
+![Console metrics overview — token usage, error rates, and activity heatmaps](/images/index-overview-page.png)
+
+## Console overview
+
+The sidebar includes:
+
+- **Messages / Traces** — Browse runs as **Thread → Trace → Span**
+- **Metrics Overview** — Token usage, latency, error rates, and activity heatmaps
+- **Alerts** — Smart notifications with Webhook delivery
+- **Security** — Policy hits, masking rules, and audit trails
+- **Settings → Instances** — Connected OpenClaw plugin status
+
+Log in to [hootrix.com/app](https://hootrix.com/app) with the same Hootrix account you used during setup to view your traces.
+
+## Instance dashboard
+
+Open **Settings → Instances** to see your connected OpenClaw hosts:
+
+![Instance dashboard — connected OpenClaw plugin nodes and online status](/images/access-instance-page.png)
+
+| Field | Description |
+| --- | --- |
+| **Hostname** | The machine running `@hootrix/openclaw-hootrix-trace` |
+| **Version** | Plugin version |
+| **Last seen** | Time of the most recent heartbeat |
+| **Workspace** | Associated Hootrix workspace |
+
+Each plugin node reports **Online**, **Offline**, or **Error** based on recent heartbeats (active within ~10 minutes = online).
+
+## Browsing Agent runs
+
+From the **Messages** tab, open a session (Thread) to see all traces in that conversation. From **Traces**, filter by Agent, Channel, or time range to compare runs side by side.
+
+Each trace row shows tokens, duration, and status. Click a row to open the [Trace detail view](/trajectory-analysis/detail-views).
+
+## Multiple Agents or workspaces
+
+If you run more than one Agent or framework, use the **Workspace** filter in the console header to switch between OpenClaw, Hermes Agent (coming soon), and other workspaces. Each workspace keeps its own trace namespace under your account.
+
+![Switch workspace — toggle between OpenClaw, Hermes Agent, and other workspaces](/images/select-workspace-feature.png)
+
+## Next Steps
+
+Click any trace to analyze it in depth on the [Metrics & Trace dashboard](/trajectory-analysis/dashboard), or ask [Sage](/ask-sage) why a run failed.

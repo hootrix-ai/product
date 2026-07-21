@@ -1,0 +1,134 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Hootrix 文档",
+  "description": "个人 AI Agent 智能运行控制平面文档 — 可观测、治理闭环与持续进化",
+  "logo": {
+    "$ref": "./branding.logo.json"
+  },
+  "favicon": "/hootrix-log.png",
+  "colors": {
+    "primary": "#6F4CFF",
+    "light": "#34D399",
+    "dark": "#059669"
+  },
+  "navigation": {
+    "languages": [
+      {
+        "language": "en",
+        "default": true,
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "overview"
+            ]
+          },
+          {
+            "group": "Getting Started",
+            "pages": [
+              "getting-started/connect-to-openclaw",
+              "getting-started/connect-hermes",
+              "getting-started/connections"
+            ]
+          },
+          {
+            "group": "Trace Analysis",
+            "pages": [
+              "trajectory-analysis/dashboard",
+              "trajectory-analysis/detail-views"
+            ]
+          },
+          {
+            "group": "Ask Sage",
+            "pages": [
+              "ask-sage"
+            ]
+          },
+          {
+            "group": "Billing & Credits",
+            "pages": [
+              "billing/credits",
+              "billing/metering-policy",
+              "billing/usage"
+            ]
+          },
+          {
+            "group": "Account",
+            "pages": [
+              "account/referrals"
+            ]
+          }
+        ]
+      },
+      {
+        "language": "zh",
+        "groups": [
+          {
+            "group": "概览",
+            "pages": [
+              "zh/overview"
+            ]
+          },
+          {
+            "group": "快速开始",
+            "pages": [
+              "zh/getting-started/connect-to-openclaw",
+              "zh/getting-started/connect-hermes",
+              "zh/getting-started/connections"
+            ]
+          },
+          {
+            "group": "Trace 分析",
+            "pages": [
+              "zh/trajectory-analysis/dashboard",
+              "zh/trajectory-analysis/detail-views"
+            ]
+          },
+          {
+            "group": "Ask Sage",
+            "pages": [
+              "zh/ask-sage"
+            ]
+          },
+          {
+            "group": "计费与积分",
+            "pages": [
+              "zh/billing/credits",
+              "zh/billing/metering-policy",
+              "zh/billing/usage"
+            ]
+          },
+          {
+            "group": "账号",
+            "pages": [
+              "zh/account/referrals"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Go to Console",
+        "href": "https://hootrix.com/app"
+      },
+      {
+        "label": "GitHub",
+        "href": "https://github.com/hootrix-ai"
+      },
+      {
+        "label": "Pricing",
+        "href": "https://hootrix.com/pricing"
+      }
+    ]
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/hootrix-ai",
+      "twitter": "https://twitter.com/hootrix"
+    }
+  }
+}

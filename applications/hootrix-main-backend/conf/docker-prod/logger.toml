@@ -1,0 +1,34 @@
+add_stacktrace=true
+add_stacktrace_min_level=2
+add_caller=true
+development=false
+add_caller_skip=true
+add_caller_skip_val=2
+
+[[loggers]]
+    min_level=-1
+    max_level=1
+    output_path="/var/log/hootrix/app.log"
+    time_format="2006-01-02 15:04:05"
+    max_size=100
+    max_backups=20
+    max_age=30
+    compress=true
+    localtime=true
+
+[[loggers]]
+    min_level=2
+    max_level=5
+    output_path="/var/log/hootrix/app.log"
+    time_format="2006-01-02 15:04:05"
+    max_size=100
+    max_backups=20
+    max_age=30
+    compress=true
+    localtime=true
+
+[log]
+    level=-1
+    development=false
+    disablestacktrace=false
+    outputPaths=["/var/log/hootrix/app.log"]

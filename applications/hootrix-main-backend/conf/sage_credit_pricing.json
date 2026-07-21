@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "pricing_policy": {
+    "markup_multiplier": 4,
+    "credit_cny_anchor": 0.068,
+    "credit_cny_anchor_note": "Starter package: 1000 credits = ¥68 CNY",
+    "usd_cny_rate": 7.25
+  },
+  "default": {
+    "provider_usd_per_1m_input": 0.15,
+    "provider_usd_per_1m_output": 0.60
+  },
+  "models": {
+    "gpt-4o-mini": {
+      "provider_usd_per_1m_input": 0.15,
+      "provider_usd_per_1m_output": 0.60
+    },
+    "gpt-4o": {
+      "provider_usd_per_1m_input": 2.5,
+      "provider_usd_per_1m_output": 10.0
+    },
+    "gpt-4-turbo": {
+      "provider_usd_per_1m_input": 10.0,
+      "provider_usd_per_1m_output": 30.0
+    },
+    "o1-mini": {
+      "provider_usd_per_1m_input": 3.0,
+      "provider_usd_per_1m_output": 12.0
+    },
+    "o1": {
+      "provider_usd_per_1m_input": 15.0,
+      "provider_usd_per_1m_output": 60.0
+    },
+    "claude-3-5-haiku-20241022": {
+      "provider_usd_per_1m_input": 0.8,
+      "provider_usd_per_1m_output": 4.0
+    },
+    "claude-3-5-sonnet-20241022": {
+      "provider_usd_per_1m_input": 3.0,
+      "provider_usd_per_1m_output": 15.0
+    },
+    "claude-3-opus-20240229": {
+      "provider_usd_per_1m_input": 15.0,
+      "provider_usd_per_1m_output": 75.0
+    },
+    "deepseek-chat": {
+      "provider_usd_per_1m_input": 0.14,
+      "provider_usd_per_1m_output": 0.28
+    },
+    "deepseek-reasoner": {
+      "provider_usd_per_1m_input": 0.55,
+      "provider_usd_per_1m_output": 2.19
+    },
+    "gemini-2.0-flash": {
+      "provider_usd_per_1m_input": 0.1,
+      "provider_usd_per_1m_output": 0.4
+    },
+    "gemini-1.5-pro": {
+      "provider_usd_per_1m_input": 1.25,
+      "provider_usd_per_1m_output": 5.0
+    },
+    "minimax-m2.5": {
+      "provider_usd_per_1m_input": 0.15,
+      "provider_usd_per_1m_output": 0.60
+    }
+  },
+  "model_prefixes": [
+    {
+      "prefix": "minimax",
+      "provider_usd_per_1m_input": 0.15,
+      "provider_usd_per_1m_output": 0.60
+    },
+    {
+      "prefix": "gpt-4o",
+      "provider_usd_per_1m_input": 2.5,
+      "provider_usd_per_1m_output": 10.0
+    },
+    {
+      "prefix": "gpt-4",
+      "provider_usd_per_1m_input": 10.0,
+      "provider_usd_per_1m_output": 30.0
+    },
+    {
+      "prefix": "o1",
+      "provider_usd_per_1m_input": 15.0,
+      "provider_usd_per_1m_output": 60.0
+    },
+    {
+      "prefix": "claude-3-5",
+      "provider_usd_per_1m_input": 3.0,
+      "provider_usd_per_1m_output": 15.0
+    },
+    {
+      "prefix": "claude-3",
+      "provider_usd_per_1m_input": 15.0,
+      "provider_usd_per_1m_output": 75.0
+    },
+    {
+      "prefix": "deepseek",
+      "provider_usd_per_1m_input": 0.14,
+      "provider_usd_per_1m_output": 0.28
+    },
+    {
+      "prefix": "gemini-2",
+      "provider_usd_per_1m_input": 0.1,
+      "provider_usd_per_1m_output": 0.4
+    },
+    {
+      "prefix": "gemini",
+      "provider_usd_per_1m_input": 1.25,
+      "provider_usd_per_1m_output": 5.0
+    }
+  ],
+  "profile_overrides": {}
+}

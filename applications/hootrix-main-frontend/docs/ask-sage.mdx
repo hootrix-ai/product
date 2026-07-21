@@ -1,0 +1,63 @@
+---
+title: Ask Sage
+description: Hootrix built-in AI analyst for trace debugging and Agent optimization
+---
+
+# Ask Sage — Your Agent Governance Assistant
+
+Sage is Hootrix's built-in AI analyst. The Trace console collects and displays runs; Sage answers questions **from live trace data**, surfaces issues you missed, and tells you what to fix and why — no exports required.
+
+Click **Ask Sage** on the right edge of any Trace console page to open the side panel.
+
+## What Sage Can Do
+
+Instead of digging through dashboards alone, ask Sage in plain language:
+
+- **Debug failures** — "Why did this run fail?" Sage can identify tool loops, timeouts, and error spans with evidence from your trace.
+- **Find cost drivers** — "Which traces burned the most tokens?" Sage ranks runs and explains input-heavy patterns (e.g. context accumulation, low cache hit rate).
+- **Understand behavior** — "What types of work does this Agent do?" Sage summarizes recent runs by tool usage and intent.
+- **Get optimization advice** — "How can I cut costs?" or "Where's the bottleneck?" Sage recommends concrete changes — split pipelines, bound context, adjust polling, spawn sub-agents for blocking steps.
+- **Navigate faster** — Agent names and trace IDs in Sage replies link directly to the relevant console pages.
+
+## Context-Aware Suggestions
+
+Sage adapts starter prompts to the page you are on:
+
+| Page | Example prompts |
+| --- | --- |
+| Trace list | "How many agents are active?", "Which run failed most recently?" |
+| Metrics overview | "What's my token trend this week?", "Any error spikes?" |
+| Trace detail | "What is this trace doing?", "Where is the bottleneck?" |
+| Billing | "Which credit pack is best value?", "How much am I spending on Sage?" |
+
+## Live Data, Not Stale Reports
+
+Every Sage answer is grounded in **current workspace data**. There are no overnight batch reports to wait for — she queries traces, spans, and metrics as you chat.
+
+When Sage works through a complex question, expand the **reasoning** bar to see intermediate steps (queries, aggregations, pattern checks).
+
+## Rich Responses
+
+Replies can include formatted text, tables, inline charts, and code snippets. Charts expand to full screen for closer inspection. Sage highlights what matters — for example flagging a run where 99%+ of tokens were input, suggesting context bloat.
+
+## Multi-Turn Follow-Up
+
+Sage remembers your conversation within the session. After an overview, drill down:
+
+> "Tell me more about run-a3f2" → Sage breaks down the span tree, identifies the expensive LLM call orchestrating many tool invocations, and shows token composition with cache vs fresh input.
+
+Use the trash icon in the header to clear history and start fresh.
+
+## What to Ask
+
+- **Cost** — "Top traces by token cost", "Daily Sage spend"
+- **Performance** — "Slowest tool calls this week", "P95 latency trend"
+- **Errors** — "Recent failures for this Agent", "Most common error messages"
+- **Security** — "Any policy hits on API keys in tool args?"
+- **Product help** — "How do I connect OpenClaw?", "What consumes credits?"
+
+Type `/analyze` in the input for structured deep-analysis workflows when available on your account.
+
+## Credits
+
+Sage LLM usage consumes credits based on **model token rates** (input and output priced separately). Trace list, overview, and security audit reads remain **free**. See [Billing & Credits](/billing/credits).

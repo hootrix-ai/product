@@ -1,0 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@800&display=swap");
+
+/* 与主站 HootrixLogoTitle 一致：猫头鹰 mark + Nunito 字标 */
+#navbar a:has(img.nav-logo) {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+#navbar a:has(img.nav-logo)::after {
+  content: "Hootrix";
+  font-family: "Nunito", sans-serif;
+  font-weight: 800;
+  font-size: 1.2rem;
+  line-height: 1;
+  letter-spacing: -0.025em;
+  color: #0a0a0a;
+}
+
+html.dark #navbar a:has(img.nav-logo)::after {
+  color: #fafafa;
+}
+
+@media (min-width: 640px) {
+  #navbar a:has(img.nav-logo)::after {
+    font-size: 1.35rem;
+  }
+}
+
+#navbar img.nav-logo {
+  height: 2rem !important;
+  width: auto !important;
+}
+
+#search-bar-entry,
+#search-bar-entry-mobile {
+  display: none !important;
+}
+
+/* Our MDX pages use their own H1 — hide the duplicate page header site-wide.
+#header {
+  display: none !important;
+} */

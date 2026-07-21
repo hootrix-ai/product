@@ -1,0 +1,64 @@
+---
+title: Metrics & Trace Dashboard
+description: Analyze agent health, token trends, and individual traces in the Hootrix console
+---
+
+# Metrics & Trace Dashboard
+
+The Hootrix Trace console combines a **Metrics Overview** with searchable **Thread** and **Trace** lists so you can understand Agent behavior at a glance.
+
+![Metrics & Trace dashboard — overview, token trends, and model analytics](/images/trace-index-overvice.png)
+
+## Metrics Overview
+
+Open **Metrics Overview** (or **Analytics → Overview**) to see workspace-level health for your selected time range:
+
+- **Run volume** — How many traces executed per period
+- **Token usage** — Input and output tokens over time, with cost estimates where model pricing is available
+- **Latency** — P50 / P95 response times across LLM and tool steps
+- **Error rate** — Failed traces and tool errors as a share of total runs
+- **Activity heatmap** — When your Agent is busiest
+
+Charts auto-bucket by range: hourly for short windows, daily for week views, weekly for longer periods.
+
+## Time Range & Filters
+
+Use the date picker to select presets (24h, 7d, 30d) or a custom range. Filter by **Agent**, **Channel**, or **Workspace** to isolate a specific OpenClaw deployment or bot.
+
+The dashboard refreshes when you change filters. Auto-refresh on list pages can be toggled — note that frequent refreshes increase browser load but **do not consume credits** for trace reads.
+
+## Trace & Session Lists
+
+Below the overview, **Messages** (sessions) and **Traces** tables list individual runs:
+
+![Session list — browse traces by session, message, and execution step](/images/trace-list-page.png)
+
+| Column | Description |
+| --- | --- |
+| Session / Trace ID | Unique identifier — click to drill in |
+| Agent | Which Agent or route handled the run |
+| Channel | Direct, group, or global session type |
+| Started at | When the run began |
+| Duration | Wall-clock execution time |
+| Tokens | Input and output token totals |
+| Status | Success, error, or in progress |
+
+Click any row to open the [Trace detail view](/trajectory-analysis/detail-views).
+
+## Comparing Runs
+
+Indie builders and tinkerers often compare prompt variants or deployments:
+
+1. Filter the trace list to the same Agent and Channel.
+2. Sort by **Tokens** or **Duration** to find outliers.
+3. Open two traces side by side (new tab) and compare span trees.
+
+Use **Metrics Overview** token charts to spot cost spikes before they hit your LLM bill.
+
+## Security & Risk Views
+
+From the sidebar, open **Security** or **Risk overview** to see policy hits (regex matches, masking events, suspicious tool args). These reads are **free** and remain available even when your credit balance is low.
+
+## Next Steps
+
+Drill into a single run on the [Trace detail page](/trajectory-analysis/detail-views), or ask [Sage](/ask-sage) which traces burned the most tokens this week.

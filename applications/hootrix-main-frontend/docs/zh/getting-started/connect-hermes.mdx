@@ -1,0 +1,94 @@
+---
+title: 连接 Hermes
+description: 在 2 分钟内将 Hermes 连接到 Hootrix — 浏览器登录自动创建 API 密钥
+---
+
+# 连接 Hermes
+
+`@hootrix/hermes-hootrix-trace` 插件会钩入 Hermes 生命周期事件 — LLM 调用、工具运行、会话边界 — 并将 **Thread → Trace → Span** 数据流式传输到 Hootrix。您**不需要**先在网站上创建 API 密钥：安装插件，运行一个命令，在浏览器中登录，凭据会自动传送到您的机器。
+
+## 开始之前
+
+- Hermes `>= 2026.3.2`
+- Node.js `>= 22.12.0`
+- 在运行 Gateway 的同一主机上安装和配置
+
+## 步骤 1：安装插件
+
+在运行 Hermes 的机器上，使用以下任一方式：
+
+**Clawhub（推荐）：**
+
+```bash
+hermes plugins install hootrix-ai/hermes-hootrix-trace
+```
+
+**npm：**
+
+```bash
+hermes plugins install @hootrix/hermes-hootrix-trace
+```
+
+**一键安装程序：**
+
+```bash
+curl -fsSL https://hootrix.com/install-hermes-trace.sh | bash
+```
+
+如果 Gateway 已在运行，请在安装后重启它。
+
+## 步骤 2：在浏览器中授权
+
+```bash
+hermes hootrix configure
+```
+
+当提示使用 **Hootrix Cloud** 时按 **Enter**。CLI 会打开您的默认浏览器到 Hootrix 连接页面。
+
+1. 如果您尚未登录，浏览器会重定向到登录页面。新用户可以使用电子邮件或 OAuth（GitHub、Google、微信、抖音 — 请参阅登录页面了解可用选项）注册。
+2. 身份验证后，Hootrix 会为此 Hermes 实例创建一个 **API 密钥** 并将其绑定到您的工作区。
+3. 当您看到 **You're all set** 时，返回终端 — 向导已收到密钥并保存了您的配置。
+
+<Warning>
+  API 密钥**仅**发送到您的本地 Hermes 客户端。它不会在浏览器中显示。请将其视为密码 — 不要分享或将其提交到源代码控制中。
+</Warning>
+
+新账户可获得 **100 个免费积分** 以探索 span 存储、Sage AI 和其他付费功能。
+
+## 步骤 3：重启 Gateway
+
+```bash
+hermes gateway restart
+```
+
+## 步骤 4：确认 traces 正在流动
+
+```bash
+hermes hootrix status
+```
+
+在 Hermes 上发送消息或运行任务，然后打开 [Trace 控制台](https://hootrix.com/app)。Traces 通常会在首次成功运行后的几分钟内出现。插件会缓冲事件并在关闭时或按间隔刷新。
+
+## 捕获的内容
+
+每次 Agent 运行都会产生一个 **Thread → Trace → Span** 层次结构：
+
+| 级别 | 描述 |
+| --- | --- |
+| **Thread** | 对话或会话（多轮上下文） |
+| **Trace** | 线程内的一次 Agent 运行或任务执行 |
+| **Span** | 单个步骤 — LLM 调用、工具调用、子 Agent 交接 |
+
+Spans 包括模型名称、token 计数、持续时间、输入/输出（取决于您的安全策略）和错误详细信息。
+
+## 如果浏览器登录失败
+
+向导会回退到手动 API 密钥输入：
+
+1. 打开 **Settings → API Keys** ([hootrix.com/settings/api-keys](https://hootrix.com/settings/api-keys))。
+2. 点击 **Create new API Key** 并立即复制密钥 — Hootrix 不会再次显示完整密钥。
+3. 当 CLI 提示您输入 API 密钥时，将其粘贴。
+
+## 后续步骤
+
+数据开始流动了吗？前往 [打开控制台](/zh/getting-started/connections) 浏览运行、检查节点健康状况并开始分析。

@@ -1,0 +1,57 @@
+---
+title: Credit System
+description: Hootrix consumption-based billing, credit packages, and consumption rules
+---
+
+# Billing and Credits
+
+Hootrix uses a **consumption-based** credit model. Purchase credits on the [Hootrix website](https://hootrix.com/settings/billing); they are consumed for **span storage**, **attachment uploads**, and **Sage AI (LLM tokens)**.
+
+**Always free (no credits):** trace reads, attachment downloads, analytics overview, **security audit**, and **smart alerts** (rules + Webhook delivery — Sage chat itself is billed separately).
+
+Manage billing at [hootrix.com/settings/billing](https://hootrix.com/settings/billing). Full rules: [Metering Policy](/billing/metering-policy).
+
+## Credit Packages
+
+| Package | Credits | USD | Notes |
+| --- | --- | --- | --- |
+| Starter | 1,000 | $10 | 1 credit ≈ $0.01 |
+| Growth | 5,000 | $50 | — |
+| Pro | 10,000 | $90 | ~10% savings |
+| Scale | 50,000 | $400 | Best value |
+
+Purchased credits expire **1 year** from purchase.
+
+## How Credits Are Consumed
+
+| Category | Charged? | Rule |
+| --- | --- | --- |
+| Trace / span reads & attachment downloads | **Free** | Console browsing |
+| Analytics, security audit, smart alerts | **Free** | Platform capabilities |
+| **Span storage (ingest)** | **Yes** | **0.01 credit per span** (linear) |
+| **Attachment upload** | **Yes** | By file size (approx. **10.9 credits / GB**) |
+| **Sage LLM** | **Yes** | Per-model token rates |
+| Sage preview (rules scan) | **Free** | No LLM |
+
+## Consumption rules
+
+Current billing meters (same as your credit ledger):
+
+- **Span storage** — **0.01 credit per span**; billed once per trace at finalize
+- **Attachment storage** — Billed by uploaded bytes; Qiniu standard storage rate × 5 markup ≈ **10.9 credits / GB** (~$0.109 / GB)
+- **Sage LLM** — Per-model input / output token rates; each LLM call billed separately
+
+## Free Credits
+
+- **Sign-up:** **100 credits**
+- **Referral:** **100 credits** for the **referrer** when a friend registers with `?ref=` — see [Referrals](/account/referrals)
+
+## Data retention
+
+Default **60 days**; choose **30 / 60 / 90 days** in the Trace console under [Settings → Data retention](https://trace.hootrix.ai/settings/data-retention). Retention does not add daily storage fees — span and attachment charges apply at ingest/upload.
+
+## Usage history
+
+The Billing page includes a **30-day usage chart** by category (spans, attachments, Sage).
+
+See also [Usage History](/billing/usage).

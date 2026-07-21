@@ -1,0 +1,75 @@
+---
+title: Trace 详情视图
+description: 用 Span 树、时间线与 Token 分解检查单次 Agent 运行
+---
+
+# Trace 详情视图
+
+从列表打开一条 Trace 后，Hootrix 控制台提供多种视图分析该次运行。
+
+## 会话详情
+
+选中一条会话后，中间面板按时间线展示该会话下的消息流 — 每条消息包含耗时、Token 用量与 Trace ID，点击可进入详情。
+
+![会话详情 — 按时间线浏览会话内的消息与 Trace](/images/thread-detail-page.png)
+
+## 消息详情
+
+点击任意消息后，右侧展示**执行步骤**树与步骤详情面板，可查看 Input、Output、Error 与 Metadata。
+
+![消息详情 — 执行步骤树与步骤 Input / Output 检查器](/images/meesage-detail-page.png)
+
+## Span 树视图
+
+默认以交互式 **Span 树** 展示执行路径。每个节点是一步 — LLM 补全、工具调用、子 Agent 委托或会话边界。
+
+### 阅读树结构
+
+- **图标** 表示步骤类型：LLM、工具、子 Agent 或会话边界
+- **层级线** 表示父子关系（例如工具 Span 挂在触发它的 LLM 回合下）
+- **徽章** 显示耗时、Token 数与估算成本
+- **模型标签** 显示所用模型（如 `gpt-4o`、`claude-3-5-sonnet`）
+
+点击 Span 打开 **Step detail** 面板，查看完整输入/输出（按安全策略脱敏）。
+
+### Step detail 面板
+
+检查器展示：
+
+- **Input / Output** — 带语法高亮的请求与响应
+- **Token counts** — Prompt、Completion 与合计（含 cache read 时一并展示）
+- **Duration** — 该步骤墙钟耗时
+- **Cost estimate** — 基于模型定价的估算（可用时）
+- **Errors** — 失败时的消息与上下文
+
+## 时间线视图
+
+切换到 **Timeline** 标签，以横向甘特图展示各 Span 的起止与时长，用于发现：
+
+- **瓶颈** — 占用总延迟最多的步骤
+- **并行** — 重叠的工具或子 Agent 工作
+- **间隙** — 步骤间的空闲（轮询、重试、阻塞 I/O）
+
+条带按 Span 类型着色。悬停看摘要，点击选中并同步检查器。
+
+## Token 与指标面板
+
+许多 Trace 详情布局包含 **Token usage** 分解：
+
+- 新输入 vs cache 读取 vs 输出 Token
+- 按模型的成本构成
+- 与工作区均值的对比
+
+便于回答「为什么这次比上次贵 10 倍」而无需离开页面。
+
+## 会话上下文
+
+在 Trace 内使用 **Go to session（进入会话）** 跳转到父 **Thread**，查看相邻回合。调试多轮失败或上下文膨胀时必不可少。
+
+## 切换视图
+
+使用顶部标签或视图切换器在 Span 树、时间线与摘要面板间移动。任一视图中选中 Span 都会更新共享检查器。
+
+## 下一步
+
+查看 Trace 时向 [Sage](/zh/ask-sage) 提问「为什么这次运行失败？」— Sage 读取同一工作区的实时数据，可定位出问题的 Span。

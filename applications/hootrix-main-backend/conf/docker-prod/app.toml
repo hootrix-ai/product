@@ -1,0 +1,78 @@
+# app.toml: Docker 生产/测试栈（compose 网络内服务名）
+# 公网 URL 请用 stack.env 注入 HOOTRIX_PUBLIC_* / HOOTRIX_TRACE_APP_PUBLIC_URL 等环境变量覆盖。
+# 统一路径示例见 deployments/README.md
+
+AppName = "hootrix-main-backend"
+RunMode = "release"
+ShutdownTimeout = 5000
+
+SigningKey="change-me-in-stack-env"
+JwtATokenExpire=10
+JwtRTokenExpire=30
+
+[Database]
+Driver = "postgres"
+
+[Pprof]
+Listen = ":9531"
+WriteTimeout=60000
+
+[HTTPServer]
+Listen=":9821"
+ReadTimeout=1000
+WriteTimeout=40000
+IdleTimeout=1000
+
+[MainSite]
+SessionDays = 7
+PublicFrontBaseURL = ""
+PublicConnectBaseURL = ""
+TraceAppPublicURL = ""
+TraceCollectorPublicURL = ""
+InternalToken = "change-me-in-stack-env"
+PublicAPIBaseURL = ""
+CORSOrigin = ""
+OutboundHTTPProxy = ""
+ExposePasswordResetToken = false
+ExposePasswordResetOtp = false
+ExposeEmailVerificationToken = false
+ExposeLoginOtp = false
+
+[MainSite.SMTP]
+Enabled = false
+Provider = ""
+SMTPServer = ""
+SMTPPort = 465
+SMTPPortTLS = 587
+Sender = ""
+AuthCode = ""
+SenderName = "Hootrix"
+
+[MainSite.OAuth.Github]
+Enabled = false
+ClientID = ""
+ClientSecret = ""
+RedirectURI = ""
+
+[MainSite.OAuth.Google]
+Enabled = false
+ClientID = ""
+ClientSecret = ""
+RedirectURI = ""
+
+[MainSite.OAuth.Wechat]
+Enabled = false
+AppID = ""
+AppSecret = ""
+RedirectURI = ""
+
+[MainSite.OAuth.Douyin]
+Enabled = false
+ClientKey = ""
+ClientSecret = ""
+RedirectURI = ""
+
+[Retention]
+DefaultDays = 60
+MinDays = 7
+MaxDays = 365

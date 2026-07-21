@@ -1,0 +1,18 @@
+
+# redis 特有的配置，可选
+[Redis]
+    Host = "r-bp1r6e3qfi7r1er0erpd.redis.rds.aliyuncs.com"
+    Port = 6379
+    DB = 0 # 主站使用使用0号库
+    Username = 'r-bp1r6e3qfi7r1er0er'
+    Password = 'hootrix-redis2026'
+    # 连接超时，ms，若不配置，使用默认值 5s
+    ConnTimeOut = 500
+    # 写数据超时，ms，若不配置，使用默认值 5s
+    WriteTimeOut = 750
+    # 读数据超时，ms，若不配置，使用默认值 5s
+    ReadTimeOut = 750
+    MaxRetries = 2
+    PoolSize=100
+    MinIdleConns=50
+

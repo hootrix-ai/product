@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: ui-sans-serif, system-ui, sans-serif;
+  /* Light shell: cool neutrals on white canvas (zinc-aligned) */
+  --background: #ffffff;
+  --foreground: #09090b;
+  --card: #fafafa;
+  --card-foreground: #09090b;
+  --primary: #09090b;
+  --primary-foreground: #fafafa;
+  --muted: #f4f4f5;
+  --muted-foreground: #71717a;
+  --border: #e4e4e7;
+  --ring: #a1a1aa;
+  --accent: #6f4cff;
+  --accent-muted: rgba(111, 76, 255, 0.1);
+  --section-alt: #f8f7ff;
+  --section-muted: #f3f1ff;
+  --brand-muted: rgba(111, 76, 255, 0.08);
+  --brand-border: rgba(111, 76, 255, 0.18);
+  --marketing-glow-teal: rgba(111, 76, 255, 0.12);
+  --marketing-glow-warm: rgba(79, 134, 247, 0.08);
+  --marketing-arc-teal: rgba(168, 85, 247, 0.18);
+  --marketing-arc-emerald: rgba(111, 76, 255, 0.14);
+  --marketing-arc-warm: rgba(79, 134, 247, 0.12);
+  --marketing-sheen: rgba(111, 76, 255, 0.14);
+  --brand: #6f4cff;
+  --brand-gradient-start: #a855f7;
+  --brand-gradient-mid: #6f4cff;
+  --brand-gradient-end: #4f86f7;
+}
+
+.dark {
+  --background: #09090b;
+  --foreground: #fafafa;
+  --card: #18181b;
+  --card-foreground: #fafafa;
+  --primary: #fafafa;
+  --primary-foreground: #09090b;
+  --muted: #27272a;
+  --muted-foreground: #a1a1aa;
+  --border: #27272a;
+  --ring: #52525b;
+  --accent: #8b6fff;
+  --accent-muted: rgba(139, 111, 255, 0.16);
+  --section-alt: #0f0d18;
+  --section-muted: #14111f;
+  --brand-muted: rgba(139, 111, 255, 0.12);
+  --brand-border: rgba(139, 111, 255, 0.28);
+  --marketing-glow-teal: rgba(139, 111, 255, 0.14);
+  --marketing-glow-warm: rgba(91, 154, 255, 0.1);
+  --marketing-arc-teal: rgba(180, 106, 255, 0.2);
+  --marketing-arc-emerald: rgba(139, 111, 255, 0.16);
+  --marketing-arc-warm: rgba(91, 154, 255, 0.14);
+  --marketing-sheen: rgba(139, 111, 255, 0.16);
+  --brand: #8b6fff;
+  --brand-gradient-start: #b46aff;
+  --brand-gradient-mid: #8b6fff;
+  --brand-gradient-end: #5b9aff;
+}
+
+html {
+  overflow-x: clip;
+  width: 100%;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+  overflow-x: clip;
+  width: 100%;
+  min-width: 0;
+}
+
+.text-brand-gradient {
+  background-image: linear-gradient(
+    135deg,
+    var(--brand-gradient-start) 0%,
+    var(--brand-gradient-mid) 45%,
+    var(--brand-gradient-end) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bg-section-alt {
+  background-color: var(--section-alt);
+}
+
+.bg-section-muted {
+  background-color: var(--section-muted);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

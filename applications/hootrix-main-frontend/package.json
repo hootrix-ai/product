@@ -1,0 +1,37 @@
+{
+  "name": "@hootrix/hootrix-main-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack -p ${PORT:-9822}",
+    "dev:with-docs": "pnpm dlx concurrently@9.1.2 -n next,mint -c cyan,magenta \"next dev --turbopack -p ${PORT:-9822}\" \"pnpm run docs:dev\"",
+    "build": "next build",
+    "build:tag": "NEXT_PUBLIC_APP_VERSION=\"${NEXT_PUBLIC_APP_VERSION:-$(git describe --tags --always 2>/dev/null || echo dev)}\" next build",
+    "start": "next start -p ${PORT:-9822}",
+    "lint": "next lint",
+    "docs:dev": "../../scripts/dev-docs.sh",
+    "docs:links": "cd docs && npx --yes mint@4.2.559 broken-links"
+  },
+  "dependencies": {
+    "gsap": "^3.12.5",
+    "@radix-ui/react-tooltip": "^1.2.8",
+    "@tanstack/react-query": "^5.62.0",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.468.0",
+    "next": "^15.1.0",
+    "next-intl": "^4.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwind-merge": "^3.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "eslint": "^9.16.0",
+    "eslint-config-next": "^15.1.0",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.16",
+    "typescript": "^5.7.0"
+  }
+}
