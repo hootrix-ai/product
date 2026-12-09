@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "Oslivo：AI要約・没入型翻訳・二言語字幕・プレーヤー強化",
+    "description": "Extension name (manifest name — store listing title)"
+  },
+  "extNameChrome": {
+    "message": "Oslivo：YouTube AI要約・二言語字幕・AI翻訳",
+    "description": "Extension name for Chrome Web Store builds (≤75 chars)"
+  },
+  "extShortDesc": {
+    "message": "AIでYouTube字幕を自動生成。二言語字幕、動画翻訳、単語学習、AI動画要約で視聴と学習をもっと効率的に。",
+    "description": "Short description (manifest description — store listing summary)"
+  },
+  "extActionTitle": {
+    "message": "もっとスマートなYouTube視聴",
+    "description": "Toolbar action / sidebar title"
+  }
+}

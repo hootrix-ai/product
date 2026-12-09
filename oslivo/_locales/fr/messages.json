@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "Oslivo: résumé IA, sous-titres bilingues",
+    "description": "Extension name (manifest name — store listing title)"
+  },
+  "extNameChrome": {
+    "message": "Oslivo : Résumé IA, sous-titres bilingues et traduction YouTube",
+    "description": "Extension name for Chrome Web Store builds (≤75 chars)"
+  },
+  "extShortDesc": {
+    "message": "Générez des sous-titres YouTube avec l’IA, profitez de sous-titres bilingues, traduisez, apprenez du vocabulaire et résumez.",
+    "description": "Short description (manifest description — store listing summary)"
+  },
+  "extActionTitle": {
+    "message": "Regardez YouTube plus intelligemment",
+    "description": "Toolbar action / sidebar title"
+  }
+}

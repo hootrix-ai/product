@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- WXT feeds this into sidebar_action.default_title on Firefox — the
+         __MSG_ ref keeps it localized; main.tsx restores document.title. -->
+    <title>__MSG_extActionTitle__</title>
+    <!-- sidebar_action.default_icon on Firefox — without it the sidebar
+         switcher shows a generic puzzle icon (no manifest.icons fallback). -->
+    <meta name="manifest.defaultIcon" content="{&quot;16&quot;: &quot;icon-16.png&quot;, &quot;32&quot;: &quot;icon-32.png&quot;}">
+    <script type="module" crossorigin src="/chunks/sidepanel-Cl4rGL8F.js"></script>
+    <link rel="modulepreload" crossorigin href="/chunks/_commonjsHelpers-DKZ2hJOu.js">
+    <link rel="modulepreload" crossorigin href="/chunks/ui-locale-CBwXJm3m.js">
+    <link rel="modulepreload" crossorigin href="/chunks/standalone-panel-BReLvqCf.js">
+    <link rel="modulepreload" crossorigin href="/chunks/index-N5hdq1Wl.js">
+    <link rel="modulepreload" crossorigin href="/chunks/api-Y5Dt2mlK.js">
+    <link rel="stylesheet" crossorigin href="/assets/sidepanel-a--b9Xkt.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

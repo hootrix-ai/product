@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "Riffara：毎日の Reddit 相棒",
+    "description": "Extension name (manifest name — store listing title)"
+  },
+  "extNameChrome": {
+    "message": "Riffara：Redditの商機発見・AI下書き・アカウントガイド",
+    "description": "Extension name for Chrome Web Store builds (≤75 chars)"
+  },
+  "extShortDesc": {
+    "message": "コミュニティの文脈やルールに合った投稿・コメントをAIで作成。サブレディットのルールを学び、投稿を監視して見込み顧客を発見。",
+    "description": "Short description (manifest description — store listing summary)"
+  },
+  "extActionTitle": {
+    "message": "Redditでビジネスチャンスを発見",
+    "description": "Toolbar action / sidebar title"
+  }
+}

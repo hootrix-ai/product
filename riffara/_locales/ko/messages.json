@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "Riffara: 당신의 일상적인 Reddit 사이드킥",
+    "description": "Extension name (manifest name — store listing title)"
+  },
+  "extNameChrome": {
+    "message": "Riffara: Reddit 잠재 고객 발굴, AI 초안 및 계정 가이드",
+    "description": "Extension name for Chrome Web Store builds (≤75 chars)"
+  },
+  "extShortDesc": {
+    "message": "커뮤니티 맥락과 규칙에 맞는 게시글·댓글 초안을 AI로 생성하고, 서브레딧 규칙을 익히며 게시물을 모니터링해 잠재 고객을 찾아보세요.",
+    "description": "Short description (manifest description — store listing summary)"
+  },
+  "extActionTitle": {
+    "message": "Reddit 비즈니스 기회 발견",
+    "description": "Toolbar action / sidebar title"
+  }
+}

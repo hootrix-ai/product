@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "Riffara：你的日常 Reddit 搭檔",
+    "description": "Extension name (manifest name — store listing title)"
+  },
+  "extNameChrome": {
+    "message": "Riffara：Reddit 商機探索、AI 草稿與帳號成長指南",
+    "description": "Extension name for Chrome Web Store builds (≤75 chars)"
+  },
+  "extShortDesc": {
+    "message": "AI 生成符合社群語境與規則的留言和貼文草稿，智能了解社群規範，自動監控貼文，發掘潛在商機。",
+    "description": "Short description (manifest description — store listing summary)"
+  },
+  "extActionTitle": {
+    "message": "探索 Reddit 商機",
+    "description": "Toolbar action / sidebar title"
+  }
+}

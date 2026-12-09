@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "Oslivo: AI सारांश, अनुवाद और सबटाइटल",
+    "description": "Extension name (manifest name — store listing title)"
+  },
+  "extNameChrome": {
+    "message": "Oslivo: YouTube AI सारांश, द्विभाषी सबटाइटल और AI अनुवाद",
+    "description": "Extension name for Chrome Web Store builds (≤75 chars)"
+  },
+  "extShortDesc": {
+    "message": "AI से YouTube सबटाइटल बनाएं, द्विभाषी कैप्शन देखें, वीडियो का अनुवाद करें, शब्दावली सीखें और सारांश पाएं।",
+    "description": "Short description (manifest description — store listing summary)"
+  },
+  "extActionTitle": {
+    "message": "YouTube देखने का स्मार्ट तरीका",
+    "description": "Toolbar action / sidebar title"
+  }
+}

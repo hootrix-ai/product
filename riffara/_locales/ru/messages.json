@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "Riffara: Ваш повседневный Reddit помощник",
+    "description": "Extension name (manifest name — store listing title)"
+  },
+  "extNameChrome": {
+    "message": "Riffara: Поиск клиентов на Reddit, ИИ-черновики и советы",
+    "description": "Extension name for Chrome Web Store builds (≤75 chars)"
+  },
+  "extShortDesc": {
+    "message": "Создавайте подходящие сообществам посты и комментарии с ИИ, изучайте правила сабреддитов и находите клиентов, отслеживая публикации.",
+    "description": "Short description (manifest description — store listing summary)"
+  },
+  "extActionTitle": {
+    "message": "Находите возможности на Reddit",
+    "description": "Toolbar action / sidebar title"
+  }
+}

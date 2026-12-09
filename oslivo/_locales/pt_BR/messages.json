@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "Oslivo: resumo IA, tradução e legendas",
+    "description": "Extension name (manifest name — store listing title)"
+  },
+  "extNameChrome": {
+    "message": "Oslivo: Resumo IA, legendas bilíngues e tradução para YouTube",
+    "description": "Extension name for Chrome Web Store builds (≤75 chars)"
+  },
+  "extShortDesc": {
+    "message": "Gere legendas do YouTube com IA, use legendas bilíngues, traduza vídeos, aprenda vocabulário e obtenha resumos.",
+    "description": "Short description (manifest description — store listing summary)"
+  },
+  "extActionTitle": {
+    "message": "Uma forma mais inteligente de ver YouTube",
+    "description": "Toolbar action / sidebar title"
+  }
+}

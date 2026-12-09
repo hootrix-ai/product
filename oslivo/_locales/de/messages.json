@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "Oslivo: KI-Zusammenfassung & Untertitel",
+    "description": "Extension name (manifest name — store listing title)"
+  },
+  "extNameChrome": {
+    "message": "Oslivo: YouTube KI-Übersicht, zweisprachige Untertitel & Übersetzung",
+    "description": "Extension name for Chrome Web Store builds (≤75 chars)"
+  },
+  "extShortDesc": {
+    "message": "Erstelle YouTube-Untertitel mit KI, nutze zweisprachige Untertitel, übersetze Videos, lerne Vokabeln und fasse Videos zusammen.",
+    "description": "Short description (manifest description — store listing summary)"
+  },
+  "extActionTitle": {
+    "message": "YouTube intelligenter ansehen",
+    "description": "Toolbar action / sidebar title"
+  }
+}

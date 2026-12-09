@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "Oslivo：AI 总结、沉浸式翻译、双语字幕、播放器增强",
+    "description": "Extension name (manifest name — store listing title)"
+  },
+  "extNameChrome": {
+    "message": "Oslivo：YouTube AI 视频总结、双语字幕与 AI 翻译",
+    "description": "Extension name for Chrome Web Store builds (≤75 chars)"
+  },
+  "extShortDesc": {
+    "message": "AI 自动生成 YouTube 字幕，享受双语字幕、沉浸式翻译、词汇学习和 AI 视频总结，让观看与学习更高效。",
+    "description": "Short description (manifest description — store listing summary)"
+  },
+  "extActionTitle": {
+    "message": "更智能的 YouTube 观看体验",
+    "description": "Toolbar action / sidebar title"
+  }
+}
