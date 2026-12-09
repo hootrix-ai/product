@@ -43,35 +43,35 @@ Recordly 支持：
 
 
 <p>
-  <img src="./docs/media/feature1.gif" width="450" alt="Recordly cursor and zoom demo video">
+  https://cdn.hootool.ai/promotional/riffara_rules.mp4
 </p>
 
 ## 账号健康检查： 你的帖子真的被看见了吗？账号有没有异常？
-你可以把摄像头素材作为气泡叠加层加入画面，使用预设位置或自定义坐标摆放，支持镜像、阴影和圆角调节，也可以让它跟随缩放变化，保证动态镜头里整体视觉更协调。
+检查帖子和评论的可见状态，及时发现可能被过滤、移除或限制的内容。了解账号参与社区的情况，避免问题长期被忽略。
 
 <p>
-  <img src="./docs/media/feature2.gif" width="450" alt="Recordly webcam overlay demo video">
+  <video src="./videos/riffara_account_check.mp4" width="450" autoplay loop muted playsinline></video>
 </p>
 
 ## AI 翻译： 语言不再是你参与 Reddit 的障碍。
-使用拖拽式时间线工具处理缩放、裁剪、变速区域、注释、额外音频区域以及裁切感知编辑，并将工作保存为 `.recordly` 项目文件，之后随时回来继续编辑。
+即时翻译帖子和评论。打破语言障碍，理解语境，并与全球Reddit社区沟通。
 
 <p>
-  <img width="450" alt="timeline editor" src="https://github.com/user-attachments/assets/3692bd8f-7b8d-4a93-b696-d17c828487ea" />
+  <video src="./videos/riffara_aitranslate.mp4" width="450" autoplay loop muted playsinline></video>
 </p>
 
 ## 商机雷达： 你的潜在客户，可能正在 Reddit 寻找解决方案。
-使用拖拽式时间线工具处理缩放、裁剪、变速区域、注释、额外音频区域以及裁切感知编辑，并将工作保存为 `.recordly` 项目文件，之后随时回来继续编辑。
+发现相关的讨论、问题以及寻找类似解决方案的人们。找到高意图的对话，无需无休止地刷Reddit。
 
 <p>
-  <img width="450" alt="timeline editor" src="https://github.com/user-attachments/assets/3692bd8f-7b8d-4a93-b696-d17c828487ea" />
+  <video src="./videos/riffara_jihui.mp4" width="450" autoplay loop muted playsinline></video>
 </p>
 
 ## AI 生成草稿： 不知道怎么评论、怎么发帖？让 AI 帮你找到合适的表达方式。
-使用拖拽式时间线工具处理缩放、裁剪、变速区域、注释、额外音频区域以及裁切感知编辑，并将工作保存为 `.recordly` 项目文件，之后随时回来继续编辑。
+评论回复和帖子草稿都能生成，贴合社区规则、Flair 要求和讨论氛围。每条内容都由你审核、编辑和发布。
 
 <p>
-  <img width="450" alt="timeline editor" src="https://github.com/user-attachments/assets/3692bd8f-7b8d-4a93-b696-d17c828487ea" />
+  <video src="./videos/riffara_reply.mp4" width="450" autoplay loop muted playsinline></video>
 </p>
 
 ---
