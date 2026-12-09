@@ -43,35 +43,35 @@ Recordly 支持：
 
 
 <p>
-  <img src="./videos/riffara_rules.webp" width="450" alt="Reddit 规则指南演示">
+  <img src="./videos/riffara_rules.webp" width="800" alt="Reddit 规则指南演示">
 </p>
 
 ## 账号健康检查： 你的帖子真的被看见了吗？账号有没有异常？
 检查帖子和评论的可见状态，及时发现可能被过滤、移除或限制的内容。了解账号参与社区的情况，避免问题长期被忽略。
 
 <p>
-  <img src="./videos/riffara_account_check.webp" width="450" alt="账号健康检查演示">
+  <img src="./videos/riffara_account_check.webp" width="800" alt="账号健康检查演示">
 </p>
 
 ## AI 翻译： 语言不再是你参与 Reddit 的障碍。
 即时翻译帖子和评论。打破语言障碍，理解语境，并与全球Reddit社区沟通。
 
 <p>
-  <img src="./videos/riffara_aitranslate.webp" width="450" alt="AI 翻译演示">
+  <img src="./videos/riffara_aitranslate.webp" width="800" alt="AI 翻译演示">
 </p>
 
 ## 商机雷达： 你的潜在客户，可能正在 Reddit 寻找解决方案。
 发现相关的讨论、问题以及寻找类似解决方案的人们。找到高意图的对话，无需无休止地刷Reddit。
 
 <p>
-  <img src="./videos/riffara_jihui.webp" width="450" alt="商机雷达演示">
+  <img src="./videos/riffara_jihui.webp" width="800" alt="商机雷达演示">
 </p>
 
 ## AI 生成草稿： 不知道怎么评论、怎么发帖？让 AI 帮你找到合适的表达方式。
 评论回复和帖子草稿都能生成，贴合社区规则、Flair 要求和讨论氛围。每条内容都由你审核、编辑和发布。
 
 <p>
-  <img src="./videos/riffara_reply.webp" width="450" alt="AI 生成草稿演示">
+  <img src="./videos/riffara_reply.webp" width="800" alt="AI 生成草稿演示">
 </p>
 
 ---
