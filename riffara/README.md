@@ -1,4 +1,4 @@
-# Languages: [English](./README.md) | [简体中文](./README.zh-CN.md) | [繁體中文](./README.zh-TW.md)
+# Languages: [English](./README.md) | [简体中文](./README.zh-CN.md) | [繁體中文](./README.zh-TW.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md) | [Русский](./README.ru.md) | [Français](./README.fr.md) | [Deutsch](./README.de.md) | [Español](./README.es.md)
 
 <h1 align="center">
   <img src="./icon-128.png" alt="" width="48" height="48" align="absmiddle" />
