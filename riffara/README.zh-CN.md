@@ -22,7 +22,7 @@ https://github.com/user-attachments/assets/dbea6807-7553-4bd2-9e4a-f569cdb17790
 - 结合 AI 智能生成符合社区语境与规则的评论和帖子草稿，让你更安全、高效地参与社区互动，轻松发现商业会。
 
 
-Recordly 支持：
+Riffara 支持：
 
 - **Chrome浏览器** 114+
 - **Firefox浏览器** 140.0+
@@ -43,48 +43,48 @@ Recordly 支持：
 
 
 <p>
-  <img src="./videos/riffara_rules.webp" width="800" alt="Reddit 规则指南演示">
+  https://github.com/user-attachments/assets/ff54ee0f-33d4-4ef9-b0c0-b07d666b9faf
 </p>
 
 ## 账号健康检查： 你的帖子真的被看见了吗？账号有没有异常？
 检查帖子和评论的可见状态，及时发现可能被过滤、移除或限制的内容。了解账号参与社区的情况，避免问题长期被忽略。
 
 <p>
-  <img src="./videos/riffara_account_check.webp" width="800" alt="账号健康检查演示">
+  https://github.com/user-attachments/assets/8c02f2f3-cd8f-49d7-b4e7-996d9591bc94
 </p>
 
 ## AI 翻译： 语言不再是你参与 Reddit 的障碍。
 即时翻译帖子和评论。打破语言障碍，理解语境，并与全球Reddit社区沟通。
 
 <p>
-  <img src="./videos/riffara_aitranslate.webp" width="800" alt="AI 翻译演示">
+  https://github.com/user-attachments/assets/fdc5a98f-0a16-4848-85f6-b04a8eff81c0
 </p>
 
 ## 商机雷达： 你的潜在客户，可能正在 Reddit 寻找解决方案。
 发现相关的讨论、问题以及寻找类似解决方案的人们。找到高意图的对话，无需无休止地刷Reddit。
 
 <p>
-  <img src="./videos/riffara_jihui.webp" width="800" alt="商机雷达演示">
+  https://github.com/user-attachments/assets/7de86d4b-6347-4c57-af8a-6d7c270482df
 </p>
 
 ## AI 生成草稿： 不知道怎么评论、怎么发帖？让 AI 帮你找到合适的表达方式。
 评论回复和帖子草稿都能生成，贴合社区规则、Flair 要求和讨论氛围。每条内容都由你审核、编辑和发布。
 
 <p>
-  <img src="./videos/riffara_reply.webp" width="800" alt="AI 生成草稿演示">
+  https://github.com/user-attachments/assets/4c61a496-0c82-4221-99b9-455c1f4f6012
 </p>
 
 ---
 
 ## 全部功能
 
-### 录制
+### Reddit 商机发现与帖子分析
 
-- 录制整个显示器或单个应用窗口
-- 录制完成后直接进入编辑器
-- 录制麦克风音频和系统音频
-- 在支持的平台上使用原生捕获后端
-- 从保存的 `.recordly` 项目文件继续编辑
+- 分析 Reddit 帖子和评论内容。
+- 识别与你的产品、业务或兴趣相关的讨论。
+- 评估帖子相关性、互动潜力和参与价值。
+- 发现适合参与的社区话题和讨论。
+- 帮助你更高效地寻找 Reddit 营销机会。
 - 可在应用中打开已有录像或已有项目文件
 
 ### 时间线与编辑
