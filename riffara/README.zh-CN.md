@@ -6,7 +6,9 @@
 </h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Chrome%20%7C%20Firefox%20%7C%20Edge-111827?style=for-the-badge" alt="Chrome Firefox Edge" />
+  <img src="https://img.shields.io/badge/Chrome-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome" />
+  <img src="https://img.shields.io/badge/Firefox-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Firefox" />
+  <img src="https://img.shields.io/badge/Edge-0078D7?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+TWljcm9zb2Z0IEVkZ2U8L3RpdGxlPjxwYXRoIGQ9Ik0yMS44NiAxNy44NnEuMTQgMCAuMjUuMTIuMS4xMy4xLjI1dC0uMTEuMzNsLS4zMi40Ni0uNDMuNTMtLjQ0LjVxLS4yMS4yNS0uMzguNDJsLS4yMi4yM3EtLjU4LjUzLTEuMzQgMS4wNC0uNzYuNTEtMS42LjkxLS44Ni40LTEuNzQuNjR0LTEuNjcuMjRxLS45IDAtMS42OS0uMjgtLjgtLjI4LTEuNDgtLjc4LS42OC0uNS0xLjIyLTEuMTctLjUzLS42Ni0uOTItMS40NC0uMzgtLjc3LS41OC0xLjYtLjItLjgzLS4yLTEuNjcgMC0xIC4zMi0xLjk2LjMzLS45Ny44Ny0xLjguMTQuOTUuNTUgMS43Ny40MS44MiAxLjAyIDEuNS42LjY4IDEuMzggMS4yMS43OC41NCAxLjY0LjkuODYuMzYgMS43Ny41Ni45Mi4yIDEuOC4yIDEuMTIgMCAyLjE4LS4yNCAxLjA2LS4yMyAyLjA2LS43MmwuMi0uMS4yLS4wNXptLTE1LjUtMS4yN3EwIDEuMS4yNyAyLjE1LjI3IDEuMDYuNzggMi4wMy41MS45NiAxLjI0IDEuNzcuNzQuODIgMS42NiAxLjQtMS40Ny0uMi0yLjgtLjc0LTEuMzMtLjU1LTIuNDgtMS4zNy0xLjE1LS44My0yLjA4LTEuOS0uOTItMS4wNy0xLjU4LTIuMzNULjM2IDE0Ljk0UTAgMTMuNTQgMCAxMi4wNnEwLS44MS4zMi0xLjQ5LjMxLS42OC44My0xLjIzLjUzLS41NSAxLjItLjk2LjY2LS40IDEuMzUtLjY2Ljc0LS4yNyAxLjUtLjM5Ljc4LS4xMiAxLjU1LS4xMi43IDAgMS40Mi4xLjcyLjEyIDEuNC4zNS42OC4yMyAxLjMyLjU3LjYzLjM1IDEuMTYuODMtLjM1IDAtLjcuMDctLjMzLjA3LS42NS4yM3YtLjAycS0uNjMuMjgtMS4yLjc0LS41Ny40Ni0xLjA1IDEuMDQtLjQ4LjU4LS44NyAxLjI2LS4zOC42Ny0uNjUgMS4zOS0uMjcuNzEtLjQyIDEuNDQtLjE1LjcyLS4xNSAxLjM4ek0xMS45Ni4wNnExLjcgMCAzLjMzLjM5IDEuNjMuMzggMy4wNyAxLjE1IDEuNDMuNzcgMi42MiAxLjkzIDEuMTggMS4xNiAxLjk4IDIuNy40OS45NC43NiAxLjk2LjI4IDEgLjI4IDIuMDggMCAuODktLjIzIDEuNy0uMjQuOC0uNjkgMS40OC0uNDUuNjgtMS4xIDEuMjItLjY0LjUzLTEuNDUuODgtLjU0LjI0LTEuMTEuMzYtLjU4LjEzLTEuMTYuMTMtLjQyIDAtLjk3LS4wMy0uNTQtLjAzLTEuMS0uMTItLjU1LS4xLTEuMDUtLjI4LS41LS4xOS0uODQtLjUtLjEyLS4wOS0uMjMtLjI0LS4xLS4xNi0uMS0uMzMgMC0uMTUuMTYtLjM1LjE2LS4yLjM1LS41LjItLjI4LjM2LS42OC4xNi0uNC4xNi0uOTUgMC0xLjA2LS40LTEuOTYtLjQtLjkxLTEuMDYtMS42NC0uNjYtLjc0LTEuNTItMS4yOC0uODYtLjU1LTEuNzktLjg5LS44NC0uMy0xLjcyLS40NC0uODctLjE0LTEuNzYtLjE0LTEuNTUgMC0zLjA2LjQ1VC45NCA3LjU1cS43MS0xLjc0IDEuODEtMy4xMyAxLjEtMS4zOCAyLjUyLTIuMzVRNi42OCAxLjEgOC4zNy41OHExLjctLjUyIDMuNTgtLjUyWiIvPjwvc3ZnPg==&logoColor=white" alt="Edge" />
   <img src="https://img.shields.io/badge/open%20source-AGPL3.0-2563eb?style=for-the-badge" alt="AGPL 3.0 license" />
 </p>
 
@@ -68,355 +70,128 @@ https://github.com/user-attachments/assets/4c61a496-0c82-4221-99b9-455c1f4f6012
 
 ## 全部功能
 
-### Reddit 商机发现与帖子分析
-
+### 🎯 Reddit 商机发现与帖子分析
+##### 智能分析 Reddit 帖子和评论讨论，帮助你发现有价值的对话和潜在客户。
 - 分析 Reddit 帖子和评论内容。
 - 识别与你的产品、业务或兴趣相关的讨论。
 - 评估帖子相关性、互动潜力和参与价值。
 - 发现适合参与的社区话题和讨论。
 - 帮助你更高效地寻找 Reddit 营销机会。
-- 可在应用中打开已有录像或已有项目文件
 
-### 时间线与编辑
+### 📋 Subreddit 社区规则检查 
 
-- 拖拽式时间线编辑
-- 裁掉不需要的片段
-- 添加手动缩放区域
-- 根据光标活动生成自动缩放建议
-- 添加加速和减速区域
-- 添加文本、图片和图形注释
-- 在时间线上添加额外音频区域
-- 裁切录制画面
-- 保存并重新打开项目，保留编辑状态
+##### 在发布帖子或评论之前，提前了解 Reddit 社区规范。
 
-### 光标控制
+- 智能分析 Subreddit 社区规则。
+- 检查社区发帖要求和参与规范。
+- 根据账号情况检查参与资格。
+- 了解可能影响帖子和评论发布的限制。
+- 减少因不了解社区规则而导致内容被删除的风险.
 
-- 显示或隐藏渲染后的光标叠加层
-- 调整光标大小
-- 光标平滑
-- 光标运动模糊
-- 点击弹跳效果
-- 光标摆动效果
-- 光标循环模式，方便导出更自然的循环片段
-- 使用 macOS 风格的渲染光标素材
 
-### 摄像头叠加
+### 👁️ Reddit 账号健康检测（Account Health Checker）
 
-- 启用或禁用摄像头叠加素材
-- 上传、替换或移除摄像头素材
-- 镜像摄像头画面
-- 调整尺寸
-- 使用预设位置或自定义 X/Y 坐标
-- 调整边距
-- 调整圆角程度
-- 调整阴影强度
-- 可选的缩放联动摄像头缩放效果
+##### 检查你的 Reddit 帖子和评论是否能够被其他用户正常看到。
 
-### 画面样式与背景
+- 检查 Reddit 帖子的可见性。
+- 检查 Reddit 评论是否正常显示。
+- 发现潜在的内容可见性问题。
+- 更好地了解账号的内容发布状态。
 
-- 内置壁纸
-- 运行时自动发现 wallpapers 目录中的壁纸
-- 上传自定义背景图片
-- 纯色背景
-- 渐变背景
-- 画面留白
-- 圆角
-- 背景模糊
-- 投影阴影
-- 最终画面的宽高比预设
+### ✍️  AI Reddit 评论/帖子生成
 
-### 导出
+##### 结合语境和社区规则，生成合适的评论和帖子草稿。
 
-- MP4 导出
-- GIF 导出
-- 导出质量选择
-- GIF 帧率选择
-- GIF 循环开关
-- GIF 尺寸预设
-- 宽高比和输出尺寸控制
-- 在系统文件管理器中定位导出文件
+- 根据原始帖子和上下文生成 AI 评论。
+- 自动理解讨论主题，生成相关回复草稿。
+- 支持多种写作语气和表达风格。
+- 根据 Subreddit 社区文化调整评论表达方式。
+- 自由编辑和优化 AI 生成的内容，再由你手动发布。
 
-### 工作流与易用性
+### 📊  Reddit 社区洞察
 
-- 可自定义键盘快捷键
-- 应用内快捷键说明
-- 在编辑器中直接打开反馈和问题链接
-- 编辑器偏好设置持久化
-- 导出后更快恢复预览
+#####  深入了解不同 Reddit 社区的用户偏好和互动规律。
 
----
+- 分析社区用户偏好和讨论趋势。
+- 发现更合适的内容发布时间。
+- 了解不同社区受欢迎的内容形式。
+- 获取社区参与策略参考。
+- 帮助你制定更有效的 Reddit 运营和营销策略。
 
-# 截图
+### 📡 Reddit 商机雷达与潜在客户发现
 
-<p align="center">
-  <img src="https://i.postimg.cc/8CrQtGJf/Screenshot-2026-04-30-at-5-11-52-pm.png" width="700" alt="Recordly recording interface screenshot">
-</p>
+##### 商机雷达根据你的产品和兴趣，帮助你发现相关 Reddit 帖子，寻找正在讨论相关问题、需求和解决方案的用户。
 
-<p align="center">
-  <img src="https://i.postimg.cc/pLSMfrTM/Screenshot-2026-04-30-at-5-11-45-pm.png" width="700" alt="Recordly editor screenshot">
-</p>
+- 自动发现与你的产品相关的 Reddit 讨论。
+- 根据产品或业务领域匹配潜在客户。
+- 识别具有商业价值的帖子和讨论。
+- 减少手动搜索 Reddit 的时间。
+- 帮助你找到自然介绍产品、参与讨论的机会。
 
-<p align="center">
-  <img src="https://i.postimg.cc/Zn9VY6bg/Screenshot-2026-03-18-at-6-32-59-pm.png" width="700" alt="Recordly timeline screenshot">
-</p>
+### 🌱 账号成长计划（Account Sapling）— 新手账号引导
 
----
+##### 通过循序渐进的引导计划，帮助 Reddit 新用户熟悉社区参与方式。
+
+- 提供引导式 Reddit 账号成长计划。
+- 帮助新用户逐步熟悉 Reddit 社区。
+- 学习 Subreddit 规则和发帖规范。
+- 培养自然、合理的社区参与习惯。
+- 降低因不熟悉 Reddit 规则而产生的操作风险。
+
+### 🌐 即时翻译（Instant Translation）
+
+- 直接翻译 Reddit 帖子。
+- 无需离开 Reddit 即可翻译评论。
+- 更轻松地浏览和参与国际社区讨论.
+
+
+### 🛡️ 广告屏蔽（Ad Shield）— 更清爽的 Reddit 浏览体验
+
+##### 减少 Reddit 浏览过程中的广告干扰。
+
+- 隐藏推广帖子。
+- 隐藏评论区广告。
+- 隐藏侧边栏推广内容。
+- 打造更清爽的 Reddit 浏览体验。
+
+
 
 # 安装
 
-## 下载构建版本
+## 本地安装
 
 预构建发布版本请见：
 
-https://github.com/webadderallorg/Recordly/releases
+https://hootool.ai/manual-chrome-extension
 
-## Windows ZIP 版
+## Chrome 浏览器安装
 
-如果发布版本提供 `Recordly-windows-x64.zip`，请将整个压缩包解压到一个文件夹，再从该文件夹运行 `Recordly.exe`。如需免安装更新，请下载并解压新版的 ZIP 压缩包。
+Chrome 应用市场 ： https://chromewebstore.google.com/detail/riffara-reddit-lead-finde/ejjngiiicbedneplnddddcbaohngdmlk
 
----
-
-## Linux AppImage
-
-如果从文件管理器打开 AppImage 后没有反应，请在终端中运行以查看错误信息。
-请先在下载的 AppImage 文件所在目录打开终端，再运行以下命令。
-
-```bash
-chmod +x ./Recordly-linux-x64.AppImage
-./Recordly-linux-x64.AppImage
-```
-
-如果错误中出现 `libfuse.so.2`，请安装适用于当前发行版的 FUSE 2 兼容包。可参阅 [AppImage 的 FUSE 指南](https://docs.appimage.org/user-guide/troubleshooting/fuse.html)，查找 `libfuse2`、`libfuse2t64` 等软件包。
-
-也可以解包并直接运行 AppImage，无需 FUSE。
-
-```bash
-./Recordly-linux-x64.AppImage --appimage-extract-and-run
-```
-
-## Arch Linux / Manjaro（yay）
-
-可通过 AUR 安装（[recordly-bin](https://aur.archlinux.org/packages/recordly-bin)）：
-
-```bash
-yay -S recordly-bin
-```
-
-PKGBUILD、桌面入口、发布同步，以及可选的**本地源码打包**都维护在 **[recordly-aur](https://github.com/firtoz/recordly-aur)** 中，因此这个仓库本身不需要承担 Arch 发布维护工作。关于维护者联系方式和软件包更新方式，请查看该仓库或 AUR 软件包页面。
+点击"添加至Chrome"按钮安装。
 
 ---
 
-## 从源码构建
+## Firefox 浏览器安装
 
-### 前置依赖
+Firefox 应用市场 ： https://addons.mozilla.org/zh-CN/firefox/addon/riffara/
 
-**macOS：** 安装 Xcode Command Line Tools（`xcode-select --install`）。
-
-**Linux（Ubuntu / Debian）：**
-
-```bash
-sudo apt install build-essential cmake libx11-dev libxtst-dev libxrandr-dev libxt-dev
-```
-
-**Windows：** 安装 Visual Studio 2022（或 Build Tools），并勾选 C++ 工作负载和 CMake。
-
-### 步骤
-
-```bash
-git clone https://github.com/webadderallorg/Recordly.git recordly
-cd recordly
-npm install
-npm run dev
-```
-
-如果需要打包构建：
-
-```bash
-npm run build
-```
-
-也可以使用平台专用构建命令：
-
-- `npm run build:mac`
-- `npm run build:win`
-- `npm run build:linux`
+点击"添加"按钮安装。
 
 ---
 
-## macOS：“App cannot be opened”
+## Edge 浏览器安装
 
-本地构建的应用可能会被 macOS 隔离。
+Edge 应用市场 ： https://microsoftedge.microsoft.com/addons/detail/redditmate-your-everyday/gilehaefodpmijiefkikhgnebnchedco
 
-可以用以下命令移除隔离标记：
-
-```bash
-xattr -rd com.apple.quarantine /Applications/Recordly.app
-```
-
----
-
-# 系统要求
-
-| 平台 | 最低版本 | 说明 |
-|---|---|---|
-| **macOS** | macOS 14.0 (Sonoma) | 使用 ScreenCaptureKit 捕获音频和麦克风所必需。 |
-| **Windows** | Windows 10 20H1（Build 19041，2020 年 5 月） | 原生 Windows Graphics Capture（WGC）辅助程序及最佳光标隐藏行为所必需。 |
-| **Linux** | 任意现代发行版 | 通过 Electron 捕获录制。系统音频通常需要 PipeWire。 |
-
-> [!IMPORTANT]
-> 在 Windows 19041 之前的版本上，录制仍可能通过回退捕获方式工作，但真实系统光标可能仍会出现在视频中。
-
----
-
-# 使用方法
-
-## 录制
-
-1. 启动 Recordly。
-2. 选择屏幕或窗口。
-3. 选择麦克风和系统音频选项。
-4. 开始录制。
-5. 停止录制后进入编辑器。
-
-## 编辑
-
-在编辑器中，你可以：
-
-- 添加裁剪、缩放、变速区域和注释
-- 调整光标行为和预览音量
-- 使用壁纸、纯色、渐变、模糊、留白和圆角来美化画面
-- 添加或调整摄像头叠加素材
-- 添加额外音频区域
-- 裁切画面并选择宽高比
-
-你可以随时将工作保存为 `.recordly` 项目。
-
-## 导出
-
-支持以下导出格式：
-
-- **MP4**，适合常规视频输出
-- **GIF**，适合轻量分享和循环片段
-
-你可以在导出前调整格式相关设置，例如质量、GIF 帧率、GIF 循环方式和输出尺寸。
-
----
-
-# 限制
-
-### 光标捕获
-
-Recordly 会在录制画面上渲染一个经过美化的光标叠加层，但真实系统光标是否能被隐藏仍取决于平台能力。
-
-**macOS**
-- ScreenCaptureKit 可以较干净地排除真实光标。
-
-**Windows**
-- 最佳效果需要 Windows 10 Build 19041+ 和原生捕获辅助程序。
-- 较旧版本会回退到 Electron 捕获，因此真实光标可能仍会显示。
-
-**Linux**
-- Electron 桌面捕获目前不支持隐藏真实光标。
-- 如果同时启用渲染光标叠加，导出中可能会同时看到真实光标和样式化光标。
-
-### 系统音频
-
-系统音频支持因平台而异。
-
-**Windows**
-- 原生 WASAPI 支持
-
-**Linux**
-- 通常需要 PipeWire
-
-**macOS**
-- 需要 macOS 14.0+ 和基于 ScreenCaptureKit 的工作流
-
----
-
-# 工作原理
-
-Recordly 将平台相关的捕获层与基于渲染器的编辑、导出流程结合在一起。
-
-**捕获**
-- Electron 负责录制流程和应用级控制
-- macOS 使用原生 ScreenCaptureKit 辅助程序
-- Windows 在可用时使用原生 Windows Graphics Capture（WGC）辅助程序和原生音频辅助程序
-
-**编辑**
-- 时间线区域定义缩放、裁剪、变速、音频叠加和注释
-- 光标和摄像头样式都保存在编辑器状态中
-
-**渲染**
-- 场景合成由 **PixiJS** 负责
-
-**导出**
-- 预览使用的同一套场景逻辑会被用于导出 MP4 或 GIF
-
-**项目**
-- `.recordly` 文件会保存源媒体路径和编辑器状态，方便后续继续编辑
-
----
-
-# 贡献
-
-欢迎贡献。
-
-特别需要帮助的方向包括：
-
-- Linux 录制与光标行为改进
-- 导出性能与稳定性优化
-- UI 和 UX 打磨
-- 本地化工作
-- 更多编辑工具与工作流优化
-
-请尽量让 Pull Request 保持聚焦，测试录制、编辑、导出流程，并避免无关重构。
-
-请参阅 `CONTRIBUTING.md` 了解具体指南。
+点击"添加"按钮安装。
 
 ---
 
 # 社区
 
-问题反馈和功能建议：
+网站地址 ： https://hootool.ai
 
-https://github.com/webadderallorg/Recordly/issues
+Reddit ： https://www.reddit.com/user/Just_Fox9699/
 
-欢迎提交 Pull Request。
-
----
-
-# 支持者名单
-
-[![Ko-Fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/webadderall)
-
-- Tadees
-- buildwithfur
-- Tobias
-- Anonymous Supporter
-- Tandava Appadoo
-- Digitalfastmind
-- Roberto Marcelino
-- Rajan RK
-- Francesco
-- Erwan
-- Anonymous supporter
-
----
-
-# 许可证
-
-Recordly 基于 **AGPL 3.0** 发布。
-
----
-
-# 致谢
-
-## 鸣谢
-
-Recordly 最初是从 [OpenScreen](https://github.com/siddharthvaddem/openscreen) 分叉而来，之后已逐步演变为一个不同的项目。
-
-创建者  
-[@webadderall](https://x.com/webadderall)
-
----
+X 留言：https://x.com/hootoolforai
