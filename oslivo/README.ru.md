@@ -15,7 +15,7 @@
 
 [Riffara](https://hootool.ai/riffara) — это интеллектуальное расширение для браузера, созданное специально для пользователей Reddit. Оно помогает удобнее взаимодействовать с сообществами, находить потенциальных клиентов и эффективнее участвовать в обсуждениях.
 
-https://github.com/user-attachments/assets/dbea6807-7553-4bd2-9e4a-f569cdb17790
+https://github.com/user-attachments/assets/bef92ac3-57f7-47d6-9ae3-dc22d1574277
 
 ## Что такое Riffara?
 
@@ -49,7 +49,7 @@ Riffara — это браузерное расширение с поддержк
 
 Заранее выявляйте распространенные риски нарушения правил, избегайте ненужных ошибок и увереннее участвуйте в обсуждениях.
 
-https://github.com/user-attachments/assets/ff54ee0f-33d4-4ef9-b0c0-b07d666b9faf
+https://github.com/user-attachments/assets/2aa03d44-3888-417e-984c-ca2209735de9
 
 ## Проверка состояния аккаунта: видят ли другие пользователи ваши публикации?
 
@@ -57,7 +57,7 @@ https://github.com/user-attachments/assets/ff54ee0f-33d4-4ef9-b0c0-b07d666b9faf
 
 Выявляйте контент, который мог быть отфильтрован, удален или ограничен, и своевременно обнаруживайте проблемы с видимостью публикаций.
 
-https://github.com/user-attachments/assets/8c02f2f3-cd8f-49d7-b4e7-996d9591bc94
+https://github.com/user-attachments/assets/3269b124-38bc-4b23-ae5c-130b9755583e
 
 ## Перевод с помощью ИИ: языковой барьер больше не помешает общению на Reddit.
 
@@ -65,7 +65,7 @@ https://github.com/user-attachments/assets/8c02f2f3-cd8f-49d7-b4e7-996d9591bc94
 
 Преодолевайте языковые барьеры, лучше понимайте контекст обсуждений и общайтесь с пользователями Reddit со всего мира.
 
-https://github.com/user-attachments/assets/fdc5a98f-0a16-4848-85f6-b04a8eff81c0
+https://github.com/user-attachments/assets/4ec97ba9-825a-41d4-938c-40f0f2127f7f
 
 ## Радар бизнес-возможностей: ваши потенциальные клиенты уже могут искать решение на Reddit.
 
@@ -73,7 +73,7 @@ https://github.com/user-attachments/assets/fdc5a98f-0a16-4848-85f6-b04a8eff81c0
 
 Выявляйте обсуждения с высоким коммерческим потенциалом, не тратя бесконечное количество времени на ручной поиск по Reddit.
 
-https://github.com/user-attachments/assets/7de86d4b-6347-4c57-af8a-6d7c270482df
+https://github.com/user-attachments/assets/6711cde8-803c-4494-9583-2d2234103add
 
 ## Генерация черновиков с помощью ИИ: не знаете, что написать? Доверьте это ИИ.
 
@@ -81,7 +81,7 @@ https://github.com/user-attachments/assets/7de86d4b-6347-4c57-af8a-6d7c270482df
 
 Каждый созданный текст можно проверить, отредактировать и опубликовать самостоятельно. Вы всегда сохраняете полный контроль над своими публикациями.
 
-https://github.com/user-attachments/assets/4c61a496-0c82-4221-99b9-455c1f4f6012
+https://github.com/user-attachments/assets/95c0d6a0-a0d9-4d2f-be2e-c317ba7e3703
 
 ---
 

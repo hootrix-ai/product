@@ -1,4 +1,6 @@
-语言: [English](./README.md) | [简体中文](./README.zh-CN.md) | [繁體中文](./README.zh-TW.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md) | [Русский](./README.ru.md) | [Français](./README.fr.md) | [Deutsch](./README.de.md) | [Español](./README.es.md)
+<p align="center">
+  <a href="./README.md">English</a> · <b>简体中文</b> · <a href="./README.ja.md">日本語</a> · <a href="./README.ko.md">한국어</a> · <a href="./README.ru.md">Русский</a> · <a href="./README.fr.md">Français</a> · <a href="./README.de.md">Deutsch</a> · <a href="./README.es.md">Español</a>
+</p>
 
 <h1 align="center">
   <img src="./icon-128.png" alt="" width="48" height="48" align="absmiddle" />
@@ -12,16 +14,16 @@
   <img src="https://img.shields.io/badge/open%20source-AGPL3.0-2563eb?style=for-the-badge" alt="AGPL 3.0 license" />
 </p>
 
-### 发现 Reddit 商机，轻松融入Reddit社区
-[Oslivo](https://hootool.ai/riffara) 一款专为**Reddit 用户打造的智能浏览器扩展**,提供原生流畅的社区辅助体验。
+### 更智能的 YouTube 观看与学习体验
+[Oslivo](https://hootool.ai/oslivo) 一款专为**YouTube 用户打造的智能浏览器扩展**,提供原生流畅的社区辅助体验。
 
-https://github.com/user-attachments/assets/dbea6807-7553-4bd2-9e4a-f569cdb17790
+https://github.com/user-attachments/assets/bef92ac3-57f7-47d6-9ae3-dc22d1574277
 
 ## Oslivo 是什么？
-一款专为 Reddit 用户打造的智能浏览器扩展，提供原生流畅的社区辅助体验。
-- 通过智能社区规则指南，帮助你了解社区规范；
-- 通过商机雷达，自动发现高意向帖子和潜在客户；
-- 结合 AI 智能生成符合社区语境与规则的评论和帖子草稿，让你更安全、高效地参与社区互动，轻松发现商业会。
+一款为YouTube用户打造的智能浏览器扩展，带来无缝、原生感十足的观看体验。
+- 通过 AI 自动生成字幕，即使是没有原生字幕的视频也一样；
+- 享受双语字幕、沉浸式翻译、词汇抽认卡以及 AI 驱动的视频摘要；
+- 更有效地学习语言，轻松理解视频。此外，强大的播放器增强功能为你带来更灵活、更智能的 YouTube 观看体验。
 
 
 Oslivo 支持：
@@ -32,128 +34,125 @@ Oslivo 支持：
 
 平台说明：
 
-- **Chrome浏览器** https://chromewebstore.google.com/detail/riffara-reddit-lead-finde/ejjngiiicbedneplnddddcbaohngdmlk
-- **Firefox浏览器** https://addons.mozilla.org/zh-CN/firefox/addon/riffara/
-- **Edge浏览器** https://microsoftedge.microsoft.com/addons/detail/redditmate-your-everyday/gilehaefodpmijiefkikhgnebnchedco
+- **Chrome浏览器** https://chromewebstore.google.com/detail/youtubemate-ai-summary-im/fndidmigkneacpkhobgcegjgjlegajhd
+- **Firefox浏览器** https://addons.mozilla.org/zh-CN/firefox/addon/oslivo/
+- **Edge浏览器** https://microsoftedge.microsoft.com/addons/detail/knkbdinghodpknnoacaflcedkkiablna
 
 ---
 
 # 核心功能
 
-## Reddit 规则指南： 别等帖子被删了，才知道社区不允许什么。
-发帖前了解 Karma、Flair、社区规则和参与要求。提前识别常见违规风险，少走弯路，让每一次参与更有把握。
+## 1、看不懂外语评论？听不懂视频内容？
+一键翻译 YouTube 评论和字幕。支持沉浸式双语翻译，原文与译文同步呈现，让你不再错过任何精彩内容。
 
 
-https://github.com/user-attachments/assets/ff54ee0f-33d4-4ef9-b0c0-b07d666b9faf
+https://github.com/user-attachments/assets/2aa03d44-3888-417e-984c-ca2209735de9
 
-## 账号健康检查： 你的帖子真的被看见了吗？账号有没有异常？
-检查帖子和评论的可见状态，及时发现可能被过滤、移除或限制的内容。了解账号参与社区的情况，避免问题长期被忽略。
+## 2、看外语视频，总要在原文和翻译之间来回切换？
+将原字幕和翻译字幕并排显示。自定义字体、颜色和位置，然后保存字幕以备后用。
 
-https://github.com/user-attachments/assets/8c02f2f3-cd8f-49d7-b4e7-996d9591bc94
+https://github.com/user-attachments/assets/3269b124-38bc-4b23-ae5c-130b9755583e
 
-## AI 翻译： 语言不再是你参与 Reddit 的障碍。
-即时翻译帖子和评论。打破语言障碍，理解语境，并与全球Reddit社区沟通。
+## 3、看完视频就忘？遇到生词还要反复查找？
+随时收藏生词，生成专属单词卡片。AI 语法分析、沉浸式学习和单词导出，让每个视频都成为你的语言课堂。
 
-https://github.com/user-attachments/assets/fdc5a98f-0a16-4848-85f6-b04a8eff81c0
+https://github.com/user-attachments/assets/4ec97ba9-825a-41d4-938c-40f0f2127f7f
 
-## 商机雷达： 你的潜在客户，可能正在 Reddit 寻找解决方案。
-发现相关的讨论、问题以及寻找类似解决方案的人们。找到高意图的对话，无需无休止地刷Reddit。
+## 4、视频太长，没时间从头看到尾？
+一键生成 AI 视频总结，通过自定义提示模板提取重点、观点和关键信息。快速掌握视频内容，还能下载保存。
 
-https://github.com/user-attachments/assets/7de86d4b-6347-4c57-af8a-6d7c270482df
+https://github.com/user-attachments/assets/6711cde8-803c-4494-9583-2d2234103add
 
-## AI 生成草稿： 不知道怎么评论、怎么发帖？让 AI 帮你找到合适的表达方式。
-评论回复和帖子草稿都能生成，贴合社区规则、Flair 要求和讨论氛围。每条内容都由你审核、编辑和发布。
+## 5、倍速太粗糙、音量太小、播放器不顺手？
+精细调节播放速度、画质和音量。自由定制播放器布局、主题、滤镜和场景模式，还能按频道记住你的播放偏好。
 
-https://github.com/user-attachments/assets/4c61a496-0c82-4221-99b9-455c1f4f6012
+https://github.com/user-attachments/assets/95c0d6a0-a0d9-4d2f-be2e-c317ba7e3703
 
 ---
 
 ## 全部功能
 
-### 🎯 Reddit 商机发现与帖子分析
-##### 智能分析 Reddit 帖子和评论讨论，帮助你发现有价值的对话和潜在客户。
-- 分析 Reddit 帖子和评论内容。
-- 识别与你的产品、业务或兴趣相关的讨论。
-- 评估帖子相关性、互动潜力和参与价值。
-- 发现适合参与的社区话题和讨论。
-- 帮助你更高效地寻找 Reddit 营销机会。
+### 🎯 1. AI 字幕生成 —— 没有原生字幕也能生成
+##### 找不到 YouTube 视频字幕？Oslivo 利用 AI 技术自动生成字幕，即使原视频没有提供字幕，也能帮助你理解视频内容。
+- 利用 AI 技术自动生成字幕。
+- 即使原视频没有提供字幕，也能帮助你理解视频内容。
+- 支持多种语言的字幕生成。
+- 可以自定义字幕的样式和位置。
+- 可以保存字幕以备后用。
 
-### 📋 Subreddit 社区规则检查 
+### 🌍 2. 双语字幕与 AI 视频翻译
 
-##### 在发布帖子或评论之前，提前了解 Reddit 社区规范。
+##### 通过双语字幕和智能翻译，轻松理解不同语言的 YouTube 视频。
 
-- 智能分析 Subreddit 社区规则。
-- 检查社区发帖要求和参与规范。
-- 根据账号情况检查参与资格。
-- 了解可能影响帖子和评论发布的限制。
-- 减少因不了解社区规则而导致内容被删除的风险.
+- 同时显示原文字幕和翻译字幕。
+- 将 YouTube 字幕翻译成你熟悉的语言。
+- 自定义字幕样式，打造舒适的观看体验。
+- 通过沉浸式字幕翻译，更轻松地理解外语内容。
 
+### 🤖 3. AI YouTube 视频总结
 
-### 👁️ Reddit 账号健康检测（Account Health Checker）
+##### 节省观看时间，快速掌握 YouTube 长视频的核心内容。
 
-##### 检查你的 Reddit 帖子和评论是否能够被其他用户正常看到。
+- 使用 AI 自动生成视频摘要。
+- 快速提取长视频中的重点信息。
+- 无需完整观看，也能快速了解视频主要内容。
+- 更高效地整理和回顾视频知识。
 
-- 检查 Reddit 帖子的可见性。
-- 检查 Reddit 评论是否正常显示。
-- 发现潜在的内容可见性问题。
-- 更好地了解账号的内容发布状态。
+### 📚 4. 单词卡片与语言学习
 
-### ✍️  AI Reddit 评论/帖子生成
+##### 将日常 YouTube 观看体验转化为语言学习机会。
 
-##### 结合语境和社区规则，生成合适的评论和帖子草稿。
+- 观看视频时随时收藏陌生单词。
+- 建立专属个人单词收藏库。
+- 随时复习已保存的单词，积累词汇量。
+- 结合真实视频场景，提高语言学习效率。
 
-- 根据原始帖子和上下文生成 AI 评论。
-- 自动理解讨论主题，生成相关回复草稿。
-- 支持多种写作语气和表达风格。
-- 根据 Subreddit 社区文化调整评论表达方式。
-- 自由编辑和优化 AI 生成的内容，再由你手动发布。
+### 🎬 5. YouTube 播放器增强
 
-### 📊  Reddit 社区洞察
+#####  通过实用的播放器增强功能，获得更智能、更舒适的 YouTube 观看体验。
 
-#####  深入了解不同 Reddit 社区的用户偏好和互动规律。
+- 使用增强的播放器控制功能。
+- 根据个人习惯调整视频观看体验。
+- 享受更加便捷、高效的视频播放体验。
 
-- 分析社区用户偏好和讨论趋势。
-- 发现更合适的内容发布时间。
-- 了解不同社区受欢迎的内容形式。
-- 获取社区参与策略参考。
-- 帮助你制定更有效的 Reddit 运营和营销策略。
+### 📥 6. 字幕下载与导出
 
-### 📡 Reddit 商机雷达与潜在客户发现
+##### 便捷下载和导出 YouTube 字幕文件，方便分享、编辑或存档。
 
-##### 商机雷达根据你的产品和兴趣，帮助你发现相关 Reddit 帖子，寻找正在讨论相关问题、需求和解决方案的用户。
-
-- 自动发现与你的产品相关的 Reddit 讨论。
-- 根据产品或业务领域匹配潜在客户。
-- 识别具有商业价值的帖子和讨论。
-- 减少手动搜索 Reddit 的时间。
+- 一键下载视频字幕文件。
+- 支持多种字幕格式（如 SRT、VTT 等）。
+- 方便分享、编辑或存档字幕内容。
+- 提高字幕使用的灵活性和可访问性。
 - 帮助你找到自然介绍产品、参与讨论的机会。
 
-### 🌱 账号成长计划（Account Sapling）— 新手账号引导
+---
 
-##### 通过循序渐进的引导计划，帮助 Reddit 新用户熟悉社区参与方式。
+### 👥 哪些用户适合使用 Oslivo？
 
-- 提供引导式 Reddit 账号成长计划。
-- 帮助新用户逐步熟悉 Reddit 社区。
-- 学习 Subreddit 规则和发帖规范。
-- 培养自然、合理的社区参与习惯。
-- 降低因不熟悉 Reddit 规则而产生的操作风险。
+- 🌐 外语学习者
+通过双语字幕、AI 自动生成字幕和单词卡片，在观看 YouTube 视频的过程中学习外语。
 
-### 🌐 即时翻译（Instant Translation）
+- 🎓 学生与知识学习者
+借助 AI 视频总结，更快理解教育类视频和知识类内容，高效提取重点信息。
 
-- 直接翻译 Reddit 帖子。
-- 无需离开 Reddit 即可翻译评论。
-- 更轻松地浏览和参与国际社区讨论.
+- ▶ YouTube 视频爱好者
+通过沉浸式字幕翻译，轻松观看和理解不同语言的视频内容。
+
+- 💡 日常 YouTube 用户
+使用播放器增强、字幕生成和翻译等功能，获得更加便捷的 YouTube 观看体验。
+
+---
 
 
-### 🛡️ 广告屏蔽（Ad Shield）— 更清爽的 Reddit 浏览体验
+### 🚀 为什么选择 Oslivo？
 
-##### 减少 Reddit 浏览过程中的广告干扰。
+- Oslivo 将 AI 字幕生成、双语字幕、视频翻译、AI 视频总结、单词学习和 YouTube 播放器增强功能整合在一个浏览器扩展中。
 
-- 隐藏推广帖子。
-- 隐藏评论区广告。
-- 隐藏侧边栏推广内容。
-- 打造更清爽的 Reddit 浏览体验。
+- 无需在多个工具之间频繁切换，就能更轻松地观看视频、理解内容和学习知识。
 
+- 让观看更智能，让理解更简单，让学习更高效。
+
+- 立即安装 Oslivo，开启更好的 YouTube 观看与学习体验！
 
 
 # 安装
@@ -166,7 +165,7 @@ https://hootool.ai/manual-chrome-extension
 
 ## Chrome 浏览器安装
 
-Chrome 应用市场 ： https://chromewebstore.google.com/detail/riffara-reddit-lead-finde/ejjngiiicbedneplnddddcbaohngdmlk
+Chrome 应用市场 ： https://chromewebstore.google.com/detail/youtubemate-ai-summary-im/fndidmigkneacpkhobgcegjgjlegajhd
 
 点击"添加至Chrome"按钮安装。
 
@@ -174,7 +173,7 @@ Chrome 应用市场 ： https://chromewebstore.google.com/detail/riffara-reddit-
 
 ## Firefox 浏览器安装
 
-Firefox 应用市场 ： https://addons.mozilla.org/zh-CN/firefox/addon/riffara/
+Firefox 应用市场 ： https://addons.mozilla.org/zh-CN/firefox/addon/oslivo/
 
 点击"添加"按钮安装。
 
@@ -182,7 +181,7 @@ Firefox 应用市场 ： https://addons.mozilla.org/zh-CN/firefox/addon/riffara/
 
 ## Edge 浏览器安装
 
-Edge 应用市场 ： https://microsoftedge.microsoft.com/addons/detail/redditmate-your-everyday/gilehaefodpmijiefkikhgnebnchedco
+Edge 应用市场 ：https://microsoftedge.microsoft.com/addons/detail/knkbdinghodpknnoacaflcedkkiablna
 
 点击"添加"按钮安装。
 

@@ -1,4 +1,6 @@
-# Idiomas: [English](./README.md) | [简体中文](./README.zh-CN.md) | [繁體中文](./README.zh-TW.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md) | [Русский](./README.ru.md) | [Français](./README.fr.md) | [Deutsch](./README.de.md) | [Español](./README.es.md)
+<p align="center">
+  <a href="./README.md">English</a> · <a href="./README.zh-CN.md">简体中文</a> · <a href="./README.ja.md">日本語</a> · <a href="./README.ko.md">한국어</a> · <a href="./README.ru.md">Русский</a> · <a href="./README.fr.md">Français</a> · <a href="./README.de.md">Deutsch</a> · <b>Español</b>
+</p>
 
 <h1 align="center">
   <img src="./icon-128.png" alt="" width="48" height="48" align="absmiddle" />
@@ -16,7 +18,7 @@
 
 <p align="center">   <a href="https://hootool.ai/riffara">Sitio web oficial</a> ·   <a href="https://chromewebstore.google.com/detail/riffara-reddit-lead-finde/ejjngiiicbedneplnddddcbaohngdmlk">Chrome Web Store</a> ·   <a href="https://addons.mozilla.org/zh-CN/firefox/addon/riffara/">Complementos de Firefox</a> ·   <a href="https://microsoftedge.microsoft.com/addons/detail/redditmate-your-everyday/gilehaefodpmijiefkikhgnebnchedco">Complementos de Edge</a> </p>
 
-<p align="center">   <img src="https://github.com/user-attachments/assets/dbea6807-7553-4bd2-9e4a-f569cdb17790" alt="Vista previa de Riffara" width="100%" /> </p>
+https://github.com/user-attachments/assets/dbea6807-7553-4bd2-9e4a-f569cdb17790
 
 ## ✨ ¿Por qué Riffara?
 
@@ -30,31 +32,31 @@ Riffara simplifica este proceso con herramientas basadas en IA que te ayudan a c
 
 Comprende las reglas y normas de cada Subreddit antes de publicar contenido o escribir comentarios. Riffara te ayuda a identificar los requisitos importantes de cada comunidad y evitar posibles infracciones.
 
-<img src="https://github.com/user-attachments/assets/ff54ee0f-33d4-4ef9-b0c0-b07d666b9faf" alt="Asistente de reglas de Reddit" width="100%" />
+https://github.com/user-attachments/assets/ff54ee0f-33d4-4ef9-b0c0-b07d666b9faf
 
 ### 2. 🛡️ Comprobación del estado de la cuenta
 
 Supervisa el estado de tu cuenta de Reddit. Consulta información importante y detecta posibles problemas a tiempo para proteger tu cuenta a largo plazo.
 
-<img src="https://github.com/user-attachments/assets/8c02f2f3-cd8f-49d7-b4e7-996d9591bc94" alt="Comprobación del estado de la cuenta" width="100%" />
+https://github.com/user-attachments/assets/8c02f2f3-cd8f-49d7-b4e7-996d9591bc94
 
 ### 3. 🌐 Traducción con IA
 
 Elimina las barreras lingüísticas en Reddit. Traduce publicaciones y comentarios fácilmente para comprender mejor las conversaciones internacionales y participar en ellas.
 
-<img src="https://github.com/user-attachments/assets/fdc5a98f-0a16-4848-85f6-b04a8eff81c0" alt="Traducción con IA" width="100%" />
+https://github.com/user-attachments/assets/fdc5a98f-0a16-4848-85f6-b04a8eff81c0
 
 ### 4. 🎯 Opportunity Radar: descubre oportunidades en Reddit
 
 Encuentra automáticamente publicaciones relevantes y clientes potenciales en Reddit. Opportunity Radar te ayuda a identificar conversaciones en las que los usuarios buscan soluciones y descubrir nuevas oportunidades de negocio.
 
-<img src="https://github.com/user-attachments/assets/7de86d4b-6347-4c57-af8a-6d7c270482df" alt="Opportunity Radar" width="100%" />
+https://github.com/user-attachments/assets/7de86d4b-6347-4c57-af8a-6d7c270482df
 
 ### 5. 🤖 Generación de borradores de comentarios y publicaciones con IA
 
 Crea comentarios y publicaciones adaptados al contexto, el tono y las normas de cada Subreddit. Riffara te ayuda a redactar respuestas más naturales y relevantes para cada comunidad.
 
-<img src="https://github.com/user-attachments/assets/4c61a496-0c82-4221-99b9-455c1f4f6012" alt="Generación de comentarios y publicaciones con IA" width="100%" />
+https://github.com/user-attachments/assets/4c61a496-0c82-4221-99b9-455c1f4f6012
 
 ## 🧩 Más funciones
 

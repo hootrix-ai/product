@@ -1,227 +1,213 @@
-# Languages: [English](./README.md) | [简体中文](./README.zh-CN.md) | [繁體中文](./README.zh-TW.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md) | [Русский](./README.ru.md) | [Français](./README.fr.md) | [Deutsch](./README.de.md) | [Español](./README.es.md)
+ 
+<p align="center">
+  <b>English</b> · <a href="./README.zh-CN.md">简体中文</a> · <a href="./README.ja.md">日本語</a> · <a href="./README.ko.md">한국어</a> · <a href="./README.ru.md">Русский</a> · <a href="./README.fr.md">Français</a> · <a href="./README.de.md">Deutsch</a> · <a href="./README.es.md">Español</a>
+</p>
 
 <h1 align="center">
   <img src="./icon-128.png" alt="" width="48" height="48" align="absmiddle" />
-  <img src="./wordmark.svg" alt="Riffara" height="48" align="absmiddle" />
+  <img src="./wordmark.svg" alt="Oslivo" height="48" align="absmiddle" />
 </h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Chrome-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome" />
   <img src="https://img.shields.io/badge/Firefox-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Firefox" />
   <img src="https://img.shields.io/badge/Edge-0078D7?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+TWljcm9zb2Z0IEVkZ2U8L3RpdGxlPjxwYXRoIGQ9Ik0yMS44NiAxNy44NnEuMTQgMCAuMjUuMTIuMS4xMy4xLjI1dC0uMTEuMzNsLS4zMi40Ni0uNDMuNTMtLjQ0LjVxLS4yMS4yNS0uMzguNDJsLS4yMi4yM3EtLjU4LjUzLTEuMzQgMS4wNC0uNzYuNTEtMS42LjkxLS44Ni40LTEuNzQuNjR0LTEuNjcuMjRxLS45IDAtMS42OS0uMjgtLjgtLjI4LTEuNDgtLjc4LS42OC0uNS0xLjIyLTEuMTctLjUzLS42Ni0uOTItMS40NC0uMzgtLjc3LS41OC0xLjYtLjItLjgzLS4yLTEuNjcgMC0xIC4zMi0xLjk2LjMzLS45Ny44Ny0xLjguMTQuOTUuNTUgMS43Ny40MS44MiAxLjAyIDEuNS42LjY4IDEuMzggMS4yMS43OC41NCAxLjY0LjkuODYuMzYgMS43Ny41Ni45Mi4yIDEuOC4yIDEuMTIgMCAyLjE4LS4yNCAxLjA2LS4yMyAyLjA2LS43MmwuMi0uMS4yLS4wNXptLTE1LjUtMS4yN3EwIDEuMS4yNyAyLjE1LjI3IDEuMDYuNzggMi4wMy41MS45NiAxLjI0IDEuNzcuNzQuODIgMS42NiAxLjQtMS40Ny0uMi0yLjgtLjc0LTEuMzMtLjU1LTIuNDgtMS4zNy0xLjE1LS44My0yLjA4LTEuOS0uOTItMS4wNy0xLjU4LTIuMzNULjM2IDE0Ljk0UTAgMTMuNTQgMCAxMi4wNnEwLS44MS4zMi0xLjQ5LjMxLS42OC44My0xLjIzLjUzLS41NSAxLjItLjk2LjY2LS40IDEuMzUtLjY2Ljc0LS4yNyAxLjUtLjM5Ljc4LS4xMiAxLjU1LS4xMi43IDAgMS40Mi4xLjcyLjEyIDEuNC4zNS42OC4yMyAxLjMyLjU3LjYzLjM1IDEuMTYuODMtLjM1IDAtLjcuMDctLjMzLjA3LS42NS4yM3YtLjAycS0uNjMuMjgtMS4yLjc0LS41Ny40Ni0xLjA1IDEuMDQtLjQ4LjU4LS44NyAxLjI2LS4zOC42Ny0uNjUgMS4zOS0uMjcuNzEtLjQyIDEuNDQtLjE1LjcyLS4xNSAxLjM4ek0xMS45Ni4wNnExLjcgMCAzLjMzLjM5IDEuNjMuMzggMy4wNyAxLjE1IDEuNDMuNzcgMi42MiAxLjkzIDEuMTggMS4xNiAxLjk4IDIuNy40OS45NC43NiAxLjk2LjI4IDEgLjI4IDIuMDggMCAuODktLjIzIDEuNy0uMjQuOC0uNjkgMS40OC0uNDUuNjgtMS4xIDEuMjItLjY0LjUzLTEuNDUuODgtLjU0LjI0LTEuMTEuMzYtLjU4LjEzLTEuMTYuMTMtLjQyIDAtLjk3LS4wMy0uNTQtLjAzLTEuMS0uMTItLjU1LS4xLTEuMDUtLjI4LS41LS4xOS0uODQtLjUtLjEyLS4wOS0uMjMtLjI0LS4xLS4xNi0uMS0uMzMgMC0uMTUuMTYtLjM1LjE2LS4yLjM1LS41LjItLjI4LjM2LS42OC4xNi0uNC4xNi0uOTUgMC0xLjA2LS40LTEuOTYtLjQtLjkxLTEuMDYtMS42NC0uNjYtLjc0LTEuNTItMS4yOC0uODYtLjU1LTEuNzktLjg5LS44NC0uMy0xLjcyLS40NC0uODctLjE0LTEuNzYtLjE0LTEuNTUgMC0zLjA2LjQ1VC45NCA3LjU1cS43MS0xLjc0IDEuODEtMy4xMyAxLjEtMS4zOCAyLjUyLTIuMzVRNi42OCAxLjEgOC4zNy41OHExLjctLjUyIDMuNTgtLjUyWiIvPjwvc3ZnPg==&logoColor=white" alt="Edge" />
-  <!-- <img src="https://img.shields.io/badge/open%20source-AGPL3.0-2563eb?style=for-the-badge" alt="AGPL 3.0 license" /> -->
+  <img src="https://img.shields.io/badge/open%20source-AGPL3.0-2563eb?style=for-the-badge" alt="AGPL 3.0 license" />
 </p>
 
-### Discover Reddit Opportunities. Engage with Communities with Confidence.
+### A Smarter YouTube Viewing and Learning Experience
 
-[Riffara](https://hootool.ai/riffara) is an intelligent browser extension designed for Reddit users, providing a seamless, native browsing experience with smart community assistance tools.
+[Oslivo](https://hootool.ai/oslivo) is an intelligent browser extension designed for **YouTube users**, bringing together powerful tools for subtitles, translation, language learning, AI video summaries, and an enhanced video player.
 
-https://github.com/user-attachments/assets/dbea6807-7553-4bd2-9e4a-f569cdb17790
+https://github.com/user-attachments/assets/bef92ac3-57f7-47d6-9ae3-dc22d1574277
 
-## What Is Riffara?
+## What is Oslivo?
 
-Riffara is an AI-powered browser extension built to help Reddit users navigate communities, discover business opportunities, and participate in discussions more effectively.
+Oslivo is an intelligent browser extension built for YouTube users, designed to make watching videos easier, smarter, and more productive.
 
-- **Smart Community Rule Guides** help you understand subreddit rules and posting requirements before participating.
-- **Opportunity Radar** automatically discovers high-intent discussions and potential customers related to your product or business.
-- **AI-Powered Draft Generation** creates context-aware comments and post drafts that align with community rules and discussion styles.
+- Automatically generate subtitles with AI, even for videos without native captions.
+- Enjoy bilingual subtitles, immersive translation, vocabulary flashcards, and AI-powered video summaries.
+- Learn languages more effectively and understand video content with ease.
+- Enhance your YouTube viewing experience with powerful video player customization and playback controls.
 
-Riffara helps you participate in Reddit communities more confidently, reduce common rule-related risks, and discover valuable business opportunities.
-
-### Browser Compatibility
-
-Riffara supports:
+Oslivo supports:
 
 - **Google Chrome** 114+
 - **Mozilla Firefox** 140.0+
 - **Microsoft Edge** 114+
 
-### Available on
+Browser extensions:
 
-- **Chrome Web Store:** https://chromewebstore.google.com/detail/riffara-reddit-lead-finde/ejjngiiicbedneplnddddcbaohngdmlk
-- **Firefox Add-ons:** https://addons.mozilla.org/zh-CN/firefox/addon/riffara/
-- **Microsoft Edge Add-ons:** https://microsoftedge.microsoft.com/addons/detail/redditmate-your-everyday/gilehaefodpmijiefkikhgnebnchedco
+- **Chrome:** https://chromewebstore.google.com/detail/youtubemate-ai-summary-im/fndidmigkneacpkhobgcegjgjlegajhd
+- **Firefox:** https://addons.mozilla.org/zh-CN/firefox/addon/oslivo/
+- **Edge:** https://microsoftedge.microsoft.com/addons/detail/knkbdinghodpknnoacaflcedkkiablna
 
 ---
 
 # Core Features
 
-## Reddit Rule Guide: Know the Rules Before Your Posts Get Removed.
+## 1. Can't understand foreign-language comments or video content?
 
-Understand Karma requirements, post flairs, subreddit rules, and participation guidelines before posting or commenting.
+Translate YouTube comments and subtitles with just one click. Immersive bilingual translation displays the original text and its translation side by side, so you never miss important details.
 
-Identify common rule-related risks in advance, avoid unnecessary mistakes, and participate in communities with greater confidence.
+https://github.com/user-attachments/assets/2aa03d44-3888-417e-984c-ca2209735de9
 
-https://github.com/user-attachments/assets/ff54ee0f-33d4-4ef9-b0c0-b07d666b9faf
+## 2. Tired of constantly switching between original subtitles and translations?
 
-## Account Health Checker: Are Your Posts Actually Visible?
+Display original and translated subtitles side by side. Customize subtitle fonts, colors, and positions, then save subtitles for future reference.
 
-Check whether your Reddit posts and comments are visible to other users and identify potential account or content issues.
+https://github.com/user-attachments/assets/3269b124-38bc-4b23-ae5c-130b9755583e
 
-Detect content that may have been filtered, removed, or restricted, so you can address visibility problems before they go unnoticed.
+## 3. Forget what you've watched or keep looking up unfamiliar words?
 
-https://github.com/user-attachments/assets/8c02f2f3-cd8f-49d7-b4e7-996d9591bc94
+Save new vocabulary while watching videos and create your own personalized flashcards. With AI grammar analysis, immersive learning, and vocabulary export, every video can become a language-learning opportunity.
 
-## AI Translation: Language Shouldn't Be a Barrier to Reddit.
+https://github.com/user-attachments/assets/4ec97ba9-825a-41d4-938c-40f0f2127f7f
 
-Translate Reddit posts and comments instantly without leaving the platform.
+## 4. Don't have time to watch long videos from beginning to end?
 
-Break language barriers, understand discussions more easily, and communicate with Reddit communities around the world.
+Generate AI-powered video summaries with one click. Use custom prompt templates to extract key points, insights, and important information. Understand the main ideas quickly and download summaries for later reference.
 
-https://github.com/user-attachments/assets/fdc5a98f-0a16-4848-85f6-b04a8eff81c0
+https://github.com/user-attachments/assets/6711cde8-803c-4494-9583-2d2234103add
 
-## Opportunity Radar: Your Next Customer Might Already Be on Reddit.
+## 5. Want more precise playback speed, better volume control, and a more flexible player?
 
-Discover relevant discussions, questions, and people actively looking for solutions like yours.
+Fine-tune playback speed, video quality, and volume. Customize the player layout, themes, filters, and viewing modes. You can also save playback preferences for individual YouTube channels.
 
-Find high-intent conversations and potential customers without endlessly browsing Reddit manually.
-
-https://github.com/user-attachments/assets/7de86d4b-6347-4c57-af8a-6d7c270482df
-
-## AI Draft Generation: Not Sure What to Say? Let AI Help.
-
-Generate context-aware Reddit comments and post drafts that fit subreddit rules, flair requirements, and community culture.
-
-Every draft is yours to review, edit, and publish, giving you full control over your interactions.
-
-https://github.com/user-attachments/assets/4c61a496-0c82-4221-99b9-455c1f4f6012
+https://github.com/user-attachments/assets/95c0d6a0-a0d9-4d2f-be2e-c317ba7e3703
 
 ---
 
-# All Features
+## All Features
 
-### 🎯 Reddit Opportunity Discovery & Post Analysis
+### 🎯 1. AI Subtitle Generation — Create Subtitles Even Without Native Captions
 
-Analyze Reddit posts and discussions to uncover valuable conversations and potential customers.
+##### Can't find subtitles for a YouTube video? Oslivo uses AI technology to automatically generate subtitles, even when the original video doesn't provide any.
 
-- Analyze Reddit posts and comment discussions.
-- Identify conversations related to your product, business, or interests.
-- Evaluate post relevance, engagement potential, and participation opportunities.
-- Discover relevant community topics and discussions worth joining.
-- Find Reddit marketing opportunities more efficiently.
+- Automatically generate subtitles using AI.
+- Create subtitles for videos without native captions.
+- Support subtitle generation in multiple languages.
+- Customize subtitle appearance and positioning.
+- Save generated subtitles for future reference.
 
-### 📋 Subreddit Community Rules Checker
+### 🌍 2. Bilingual Subtitles & AI Video Translation
 
-Understand subreddit guidelines before publishing posts or comments.
+##### Understand YouTube videos in different languages with bilingual subtitles and intelligent translation.
 
-- Automatically analyze subreddit community rules.
-- Check posting requirements and participation guidelines.
-- Evaluate participation eligibility based on your account status.
-- Identify restrictions that may affect your posts and comments.
-- Reduce the risk of content removal caused by unfamiliarity with community rules.
+- Display original and translated subtitles simultaneously.
+- Translate YouTube subtitles into your preferred language.
+- Customize subtitle styles for a more comfortable viewing experience.
+- Use immersive subtitle translation to understand foreign-language content more easily.
 
-### 👁️ Reddit Account Health Checker
+### 🤖 3. AI YouTube Video Summaries
 
-Check whether your Reddit posts and comments are visible to other users.
+##### Save time and quickly understand the key points of long YouTube videos.
 
-- Check Reddit post visibility.
-- Check whether Reddit comments are displayed normally.
-- Identify potential content visibility issues.
-- Better understand the publishing status of your Reddit account.
+- Automatically generate AI-powered video summaries.
+- Extract key information and important insights from long videos.
+- Understand the main content without watching the entire video.
+- Organize and review video knowledge more efficiently.
 
-### ✍️ AI Reddit Comment & Post Generator
+### 📚 4. Vocabulary Flashcards & Language Learning
 
-Generate relevant Reddit comments and post drafts based on discussion context and community rules.
+##### Turn everyday YouTube viewing into an opportunity to learn new languages.
 
-- Generate AI-powered comments based on original posts and discussion context.
-- Understand discussion topics and create relevant reply drafts.
-- Support multiple writing tones and communication styles.
-- Adapt comment wording to the culture of different subreddits.
-- Edit and refine AI-generated content before manually publishing it.
+- Save unfamiliar words while watching videos.
+- Build your own personal vocabulary collection.
+- Review saved words anytime and gradually expand your vocabulary.
+- Learn words in real-world contexts through authentic video content.
 
-### 📊 Reddit Community Insights
+### 🎬 5. YouTube Video Player Enhancements
 
-Understand audience preferences and engagement patterns across different Reddit communities.
+##### Enjoy a smarter and more comfortable YouTube viewing experience with powerful player enhancements.
 
-- Analyze community preferences and discussion trends.
-- Discover suitable times to publish content.
-- Understand which content formats perform well in different communities.
-- Get insights to guide your community participation strategy.
-- Develop more effective Reddit marketing and engagement strategies.
+- Access enhanced playback controls.
+- Customize your video viewing experience to match your preferences.
+- Enjoy more convenient and flexible video playback.
 
-### 📡 Reddit Opportunity Radar & Lead Discovery
+### 📥 6. Subtitle Download & Export
 
-Discover relevant Reddit discussions based on your product, business, or interests to identify potential customers looking for solutions.
+##### Easily download and export YouTube subtitles for editing, sharing, or archiving.
 
-- Automatically discover Reddit discussions related to your product.
-- Match potential customers based on your product or business niche.
-- Identify posts and conversations with commercial potential.
-- Reduce the time spent manually searching Reddit.
-- Find natural opportunities to introduce your product and join relevant discussions.
-
-### 🌱 Account Sapling — Guided Reddit Account Growth
-
-A step-by-step onboarding experience designed to help new Reddit users understand how to participate in communities naturally.
-
-- Follow a guided Reddit account growth plan.
-- Learn how to navigate and participate in Reddit communities.
-- Understand subreddit rules and posting requirements.
-- Build natural and responsible community participation habits.
-- Reduce risks caused by unfamiliarity with Reddit rules and guidelines.
-
-### 🌐 Instant Translation
-
-Break language barriers and participate in global Reddit discussions.
-
-- Translate Reddit posts instantly.
-- Translate comments without leaving Reddit.
-- Browse and participate in international communities more easily.
-
-### 🛡️ Ad Shield — A Cleaner Reddit Browsing Experience
-
-Reduce advertising distractions while browsing Reddit.
-
-- Hide promoted posts.
-- Hide advertisements in comment sections.
-- Hide promoted content in the sidebar.
-- Enjoy a cleaner and more focused Reddit browsing experience.
+- Download subtitle files with one click.
+- Support multiple subtitle formats, including SRT and VTT.
+- Easily share, edit, and archive subtitle content.
+- Enjoy greater flexibility and accessibility when working with subtitles.
 
 ---
+
+### 👥 Who Is Oslivo For?
+
+- 🌐 **Language Learners**
+
+  Learn foreign languages while watching YouTube videos with bilingual subtitles, AI-generated captions, and vocabulary flashcards.
+
+- 🎓 **Students & Knowledge Seekers**
+
+  Use AI video summaries to understand educational and informative videos faster and extract essential information more efficiently.
+
+- ▶ **YouTube Enthusiasts**
+
+  Watch and understand videos in different languages with immersive subtitle translation.
+
+- 💡 **Everyday YouTube Users**
+
+  Improve your viewing experience with enhanced playback controls, subtitle generation, and intelligent translation.
+
+---
+
+### 🚀 Why Choose Oslivo?
+
+- Oslivo brings AI subtitle generation, bilingual subtitles, video translation, AI video summaries, vocabulary learning, and YouTube player enhancements together in one browser extension.
+
+- No need to constantly switch between multiple tools. Watch videos, understand content, and learn new things more easily in one place.
+
+- Make watching smarter, understanding easier, and learning more effective.
+
+- Install Oslivo today and enjoy a better YouTube viewing and learning experience!
 
 # Installation
 
 ## Manual Installation
 
-For pre-built releases and installation instructions, visit:
+Prebuilt extension packages are available here:
 
 https://hootool.ai/manual-chrome-extension
 
-## Chrome Installation
+## Install on Google Chrome
 
 Chrome Web Store:
 
-https://chromewebstore.google.com/detail/riffara-reddit-lead-finde/ejjngiiicbedneplnddddcbaohngdmlk
+https://chromewebstore.google.com/detail/youtubemate-ai-summary-im/fndidmigkneacpkhobgcegjgjlegajhd
 
-Click **Add to Chrome** to install Riffara.
+Click **"Add to Chrome"** to install the extension.
 
 ---
 
-## Firefox Installation
+## Install on Mozilla Firefox
 
 Firefox Add-ons:
 
-https://addons.mozilla.org/zh-CN/firefox/addon/riffara/
+https://addons.mozilla.org/zh-CN/firefox/addon/oslivo/
 
-Click **Add** to install Riffara.
+Click **"Add"** to install the extension.
 
 ---
 
-## Microsoft Edge Installation
+## Install on Microsoft Edge
 
 Microsoft Edge Add-ons:
 
-https://microsoftedge.microsoft.com/addons/detail/redditmate-your-everyday/gilehaefodpmijiefkikhgnebnchedco
+https://microsoftedge.microsoft.com/addons/detail/knkbdinghodpknnoacaflcedkkiablna
 
-Click **Get** to install Riffara.
-
----
-
-# Community & Links
-
-- **Official Website:** https://hootool.ai
-- **Reddit:** https://www.reddit.com/user/Just_Fox9699/
-- **X (Twitter):** https://x.com/hootoolforai
+Click **"Get"** to install the extension.
 
 ---
 
-**Riffara — Discover Opportunities. Participate Smarter. Grow with Reddit.**
+# Community
+
+Official Website: https://hootool.ai
+
+Reddit: https://www.reddit.com/user/Just_Fox9699/
+
+X: https://x.com/hootoolforai
