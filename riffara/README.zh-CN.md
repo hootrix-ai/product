@@ -1,8 +1,9 @@
 语言: [EN](README.md) | 简体中文 | [EN](README.md) | 繁体中文 |
 
-<p align="center">
-  <img width="220" alt="Riffara logo" src="https://raw.githubusercontent.com/hootrix-ai/product/main/riffara/icon-128.png" />
-</p>
+<h1 align="center">
+  <img src="./icon-128.png" alt="" width="48" height="48" align="absmiddle" />
+  <img src="./wordmark.svg" alt="Riffara" height="48" align="absmiddle" />
+</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Chrome%20%7C%20Firefox%20%7C%20Edge-111827?style=for-the-badge" alt="Chrome Firefox Edge" />
@@ -12,7 +13,7 @@
 ### 发现 Reddit 商机，轻松融入Reddit社区
 [Riffara](https://hootool.ai/riffara) 一款专为**Reddit 用户打造的智能浏览器扩展**,提供原生流畅的社区辅助体验。
 
-https://github.com/user-attachments/assets/9b66c71d-ac97-49ff-a0c9-63ac26edf2e4
+<video src="https://github.com/hootrix-ai/product/raw/main/riffara/videos/riffara_main.mp4" width="100%" controls></video>
 
 ## Riffara 是什么？
 一款专为 Reddit 用户打造的智能浏览器扩展，提供原生流畅的社区辅助体验。
