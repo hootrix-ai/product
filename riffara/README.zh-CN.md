@@ -42,37 +42,27 @@ Riffara 支持：
 发帖前了解 Karma、Flair、社区规则和参与要求。提前识别常见违规风险，少走弯路，让每一次参与更有把握。
 
 
-<p>
-  https://github.com/user-attachments/assets/ff54ee0f-33d4-4ef9-b0c0-b07d666b9faf
-</p>
+https://github.com/user-attachments/assets/ff54ee0f-33d4-4ef9-b0c0-b07d666b9faf
 
 ## 账号健康检查： 你的帖子真的被看见了吗？账号有没有异常？
 检查帖子和评论的可见状态，及时发现可能被过滤、移除或限制的内容。了解账号参与社区的情况，避免问题长期被忽略。
 
-<p>
-  https://github.com/user-attachments/assets/8c02f2f3-cd8f-49d7-b4e7-996d9591bc94
-</p>
+https://github.com/user-attachments/assets/8c02f2f3-cd8f-49d7-b4e7-996d9591bc94
 
 ## AI 翻译： 语言不再是你参与 Reddit 的障碍。
 即时翻译帖子和评论。打破语言障碍，理解语境，并与全球Reddit社区沟通。
 
-<p>
-  https://github.com/user-attachments/assets/fdc5a98f-0a16-4848-85f6-b04a8eff81c0
-</p>
+https://github.com/user-attachments/assets/fdc5a98f-0a16-4848-85f6-b04a8eff81c0
 
 ## 商机雷达： 你的潜在客户，可能正在 Reddit 寻找解决方案。
 发现相关的讨论、问题以及寻找类似解决方案的人们。找到高意图的对话，无需无休止地刷Reddit。
 
-<p>
-  https://github.com/user-attachments/assets/7de86d4b-6347-4c57-af8a-6d7c270482df
-</p>
+https://github.com/user-attachments/assets/7de86d4b-6347-4c57-af8a-6d7c270482df
 
 ## AI 生成草稿： 不知道怎么评论、怎么发帖？让 AI 帮你找到合适的表达方式。
 评论回复和帖子草稿都能生成，贴合社区规则、Flair 要求和讨论氛围。每条内容都由你审核、编辑和发布。
 
-<p>
-  https://github.com/user-attachments/assets/4c61a496-0c82-4221-99b9-455c1f4f6012
-</p>
+https://github.com/user-attachments/assets/4c61a496-0c82-4221-99b9-455c1f4f6012
 
 ---
 
