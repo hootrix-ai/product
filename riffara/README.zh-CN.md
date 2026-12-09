@@ -1,4 +1,6 @@
-语言: [English](./README.md) | [简体中文](./README.zh-CN.md) | [繁體中文](./README.zh-TW.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md) | [Русский](./README.ru.md) | [Français](./README.fr.md) | [Deutsch](./README.de.md) | [Español](./README.es.md)
+<p align="center">
+  <a href="./README.md">English</a> · <b>简体中文</b> · <a href="./README.ja.md">日本語</a> · <a href="./README.ko.md">한국어</a> · <a href="./README.ru.md">Русский</a> · <a href="./README.fr.md">Français</a> · <a href="./README.de.md">Deutsch</a> · <a href="./README.es.md">Español</a>
+</p>
 
 <h1 align="center">
   <img src="./icon-128.png" alt="" width="48" height="48" align="absmiddle" />
@@ -10,187 +12,89 @@
   <img src="https://img.shields.io/badge/Firefox-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Firefox" />
   <img src="https://img.shields.io/badge/Edge-0078D7?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+TWljcm9zb2Z0IEVkZ2U8L3RpdGxlPjxwYXRoIGQ9Ik0yMS44NiAxNy44NnEuMTQgMCAuMjUuMTIuMS4xMy4xLjI1dC0uMTEuMzNsLS4zMi40Ni0uNDMuNTMtLjQ0LjVxLS4yMS4yNS0uMzguNDJsLS4yMi4yM3EtLjU4LjUzLTEuMzQgMS4wNC0uNzYuNTEtMS42LjkxLS44Ni40LTEuNzQuNjR0LTEuNjcuMjRxLS45IDAtMS42OS0uMjgtLjgtLjI4LTEuNDgtLjc4LS42OC0uNS0xLjIyLTEuMTctLjUzLS42Ni0uOTItMS40NC0uMzgtLjc3LS41OC0xLjYtLjItLjgzLS4yLTEuNjcgMC0xIC4zMi0xLjk2LjMzLS45Ny44Ny0xLjguMTQuOTUuNTUgMS43Ny40MS44MiAxLjAyIDEuNS42LjY4IDEuMzggMS4yMS43OC41NCAxLjY0LjkuODYuMzYgMS43Ny41Ni45Mi4yIDEuOC4yIDEuMTIgMCAyLjE4LS4yNCAxLjA2LS4yMyAyLjA2LS43MmwuMi0uMS4yLS4wNXptLTE1LjUtMS4yN3EwIDEuMS4yNyAyLjE1LjI3IDEuMDYuNzggMi4wMy41MS45NiAxLjI0IDEuNzcuNzQuODIgMS42NiAxLjQtMS40Ny0uMi0yLjgtLjc0LTEuMzMtLjU1LTIuNDgtMS4zNy0xLjE1LS44My0yLjA4LTEuOS0uOTItMS4wNy0xLjU4LTIuMzNULjM2IDE0Ljk0UTAgMTMuNTQgMCAxMi4wNnEwLS44MS4zMi0xLjQ5LjMxLS42OC44My0xLjIzLjUzLS41NSAxLjItLjk2LjY2LS40IDEuMzUtLjY2Ljc0LS4yNyAxLjUtLjM5Ljc4LS4xMiAxLjU1LS4xMi43IDAgMS40Mi4xLjcyLjEyIDEuNC4zNS42OC4yMyAxLjMyLjU3LjYzLjM1IDEuMTYuODMtLjM1IDAtLjcuMDctLjMzLjA3LS42NS4yM3YtLjAycS0uNjMuMjgtMS4yLjc0LS41Ny40Ni0xLjA1IDEuMDQtLjQ4LjU4LS44NyAxLjI2LS4zOC42Ny0uNjUgMS4zOS0uMjcuNzEtLjQyIDEuNDQtLjE1LjcyLS4xNSAxLjM4ek0xMS45Ni4wNnExLjcgMCAzLjMzLjM5IDEuNjMuMzggMy4wNyAxLjE1IDEuNDMuNzcgMi42MiAxLjkzIDEuMTggMS4xNiAxLjk4IDIuNy40OS45NC43NiAxLjk2LjI4IDEgLjI4IDIuMDggMCAuODktLjIzIDEuNy0uMjQuOC0uNjkgMS40OC0uNDUuNjgtMS4xIDEuMjItLjY0LjUzLTEuNDUuODgtLjU0LjI0LTEuMTEuMzYtLjU4LjEzLTEuMTYuMTMtLjQyIDAtLjk3LS4wMy0uNTQtLjAzLTEuMS0uMTItLjU1LS4xLTEuMDUtLjI4LS41LS4xOS0uODQtLjUtLjEyLS4wOS0uMjMtLjI0LS4xLS4xNi0uMS0uMzMgMC0uMTUuMTYtLjM1LjE2LS4yLjM1LS41LjItLjI4LjM2LS42OC4xNi0uNC4xNi0uOTUgMC0xLjA2LS40LTEuOTYtLjQtLjkxLTEuMDYtMS42NC0uNjYtLjc0LTEuNTItMS4yOC0uODYtLjU1LTEuNzktLjg5LS44NC0uMy0xLjcyLS40NC0uODctLjE0LTEuNzYtLjE0LTEuNTUgMC0zLjA2LjQ1VC45NCA3LjU1cS43MS0xLjc0IDEuODEtMy4xMyAxLjEtMS4zOCAyLjUyLTIuMzVRNi42OCAxLjEgOC4zNy41OHExLjctLjUyIDMuNTgtLjUyWiIvPjwvc3ZnPg==&logoColor=white" alt="Edge" />
 </p>
+<h3 align="center">发现 Reddit 商机，更安全、更聪明地在社区中成长。</h3>
 
-### 发现 Reddit 商机，轻松融入Reddit社区
-[Riffara](https://hootool.ai/riffara) 一款专为**Reddit 用户打造的智能浏览器扩展**,提供原生流畅的社区辅助体验。
+<p align="center">   Riffara 是一款专为 Reddit 打造的 AI 浏览器扩展。它帮助你理解社区规则、发现潜在客户，并创作贴合语境的帖子和评论——让你更高效、更安全地使用 Reddit。 </p>
+
+<p align="center">   <a href="https://hootool.ai/riffara">官方网站</a> ·   <a href="https://chromewebstore.google.com/detail/riffara-reddit-lead-finde/ejjngiiicbedneplnddddcbaohngdmlk">Chrome 应用商店</a> ·   <a href="https://addons.mozilla.org/zh-CN/firefox/addon/riffara/">Firefox 附加组件</a> ·   <a href="https://microsoftedge.microsoft.com/addons/detail/redditmate-your-everyday/gilehaefodpmijiefkikhgnebnchedco">Edge 加载项</a> </p>
 
 https://github.com/user-attachments/assets/dbea6807-7553-4bd2-9e4a-f569cdb17790
 
-## Riffara 是什么？
-一款专为 Reddit 用户打造的智能浏览器扩展，提供原生流畅的社区辅助体验。
-- 通过智能社区规则指南，帮助你了解社区规范；
-- 通过商机雷达，自动发现高意向帖子和潜在客户；
-- 结合 AI 智能生成符合社区语境与规则的评论和帖子草稿，让你更安全、高效地参与社区互动，轻松发现商业会。
+## ✨ 为什么选择 Riffara？
 
+Reddit 提供了与社区交流、分享知识和发现潜在客户的众多机会。但对新用户来说，理解每个 Subreddit 的规则并恰当地参与并不容易。
 
-Riffara 支持：
+Riffara 通过 AI 驱动的功能简化了这一过程，帮助你更好地理解 Reddit、发现相关机会，并真诚地与社区互动。
 
-- **Chrome浏览器** 114+
-- **Firefox浏览器** 140.0+
-- **Edge浏览器** 114+ 
+## 🚀 核心功能
 
-平台说明：
+### 1. 📖 Reddit 规则助手
 
-- **Chrome浏览器** https://chromewebstore.google.com/detail/riffara-reddit-lead-finde/ejjngiiicbedneplnddddcbaohngdmlk
-- **Firefox浏览器** https://addons.mozilla.org/zh-CN/firefox/addon/riffara/
-- **Edge浏览器** https://microsoftedge.microsoft.com/addons/detail/redditmate-your-everyday/gilehaefodpmijiefkikhgnebnchedco
-
----
-
-# 核心功能
-
-## Reddit 规则指南： 别等帖子被删了，才知道社区不允许什么。
-发帖前了解 Karma、Flair、社区规则和参与要求。提前识别常见违规风险，少走弯路，让每一次参与更有把握。
-
+在发帖或评论之前，先了解 Subreddit 的规则和要求。Riffara 帮助你掌握重要的社区规则，避免可能的违规。
 
 https://github.com/user-attachments/assets/ff54ee0f-33d4-4ef9-b0c0-b07d666b9faf
 
-## 账号健康检查： 你的帖子真的被看见了吗？账号有没有异常？
-检查帖子和评论的可见状态，及时发现可能被过滤、移除或限制的内容。了解账号参与社区的情况，避免问题长期被忽略。
+### 2. 🛡️ 账号健康检查
+
+随时掌握你的 Reddit 账号状态。检查重要的账号信息，及早发现潜在风险，长久保护你的账号。
 
 https://github.com/user-attachments/assets/8c02f2f3-cd8f-49d7-b4e7-996d9591bc94
 
-## AI 翻译： 语言不再是你参与 Reddit 的障碍。
-即时翻译帖子和评论。打破语言障碍，理解语境，并与全球Reddit社区沟通。
+### 3. 🌐 AI 翻译
+
+打破 Reddit 上的语言障碍。快速便捷地翻译帖子和评论，更好地理解国际讨论并轻松参与其中。
 
 https://github.com/user-attachments/assets/fdc5a98f-0a16-4848-85f6-b04a8eff81c0
 
-## 商机雷达： 你的潜在客户，可能正在 Reddit 寻找解决方案。
-发现相关的讨论、问题以及寻找类似解决方案的人们。找到高意图的对话，无需无休止地刷Reddit。
+### 4. 🎯 商机雷达 —— 发现 Reddit 商机
+
+自动发现相关的 Reddit 帖子和潜在客户。商机雷达帮助你识别有明确需求的讨论，发现有价值的商业机会。
 
 https://github.com/user-attachments/assets/7de86d4b-6347-4c57-af8a-6d7c270482df
 
-## AI 生成草稿： 不知道怎么评论、怎么发帖？让 AI 帮你找到合适的表达方式。
-评论回复和帖子草稿都能生成，贴合社区规则、Flair 要求和讨论氛围。每条内容都由你审核、编辑和发布。
+### 5. 🤖 AI 评论与帖子草稿
+
+生成贴合 Subreddit 语境和语气的评论与帖子。Riffara 帮助你写出更自然的草稿，更好地遵守社区规则。
 
 https://github.com/user-attachments/assets/4c61a496-0c82-4221-99b9-455c1f4f6012
 
----
+## 🧩 更多功能
 
-## 全部功能
+- **社区洞察（Community Insights）**：获取 Subreddit 及其社区活动的有用信息。
+- **账号成长计划（Account Sapling）**：新手友好计划，帮助新 Reddit 账号逐步建立自然活跃的行为。
+- **即时翻译（Instant Translation）**：边浏览边翻译 Reddit 内容。
+- **广告屏蔽（Ad Shield）**：隐藏烦人的广告，享受更清爽的 Reddit 体验。
 
-### 🎯 Reddit 商机发现与帖子分析
-##### 智能分析 Reddit 帖子和评论讨论，帮助你发现有价值的对话和潜在客户。
-- 分析 Reddit 帖子和评论内容。
-- 识别与你的产品、业务或兴趣相关的讨论。
-- 评估帖子相关性、互动潜力和参与价值。
-- 发现适合参与的社区话题和讨论。
-- 帮助你更高效地寻找 Reddit 营销机会。
+## 📦 安装
 
-### 📋 Subreddit 社区规则检查 
+从你常用的浏览器商店安装 Riffara：
 
-##### 在发布帖子或评论之前，提前了解 Reddit 社区规范。
+- [Chrome 应用商店](https://chromewebstore.google.com/detail/riffara-reddit-lead-finde/ejjngiiicbedneplnddddcbaohngdmlk)
+- [Firefox 附加组件](https://addons.mozilla.org/zh-CN/firefox/addon/riffara/)
+- [Microsoft Edge 加载项](https://microsoftedge.microsoft.com/addons/detail/redditmate-your-everyday/gilehaefodpmijiefkikhgnebnchedco)
 
-- 智能分析 Subreddit 社区规则。
-- 检查社区发帖要求和参与规范。
-- 根据账号情况检查参与资格。
-- 了解可能影响帖子和评论发布的限制。
-- 减少因不了解社区规则而导致内容被删除的风险.
+更多信息请查看我们的[安装指南](https://hootool.ai/manual-chrome-extension)。
 
+## 🌍 支持的浏览器
 
-### 👁️ Reddit 账号健康检测（Account Health Checker）
+- Google Chrome 114+
+- Mozilla Firefox 140.0+
+- Microsoft Edge 114+
 
-##### 检查你的 Reddit 帖子和评论是否能够被其他用户正常看到。
+## 🔒 隐私与安全
 
-- 检查 Reddit 帖子的可见性。
-- 检查 Reddit 评论是否正常显示。
-- 发现潜在的内容可见性问题。
-- 更好地了解账号的内容发布状态。
+Riffara 旨在帮助你更有意识、更安全地使用 Reddit。本扩展协助你理解社区规则并创作合适的内容。AI 生成的建议仅为草稿，发布前请务必自行检查。
 
-### ✍️  AI Reddit 评论/帖子生成
+## 💬 反馈与社区
 
-##### 结合语境和社区规则，生成合适的评论和帖子草稿。
+我们期待你的反馈和建议！
 
-- 根据原始帖子和上下文生成 AI 评论。
-- 自动理解讨论主题，生成相关回复草稿。
-- 支持多种写作语气和表达风格。
-- 根据 Subreddit 社区文化调整评论表达方式。
-- 自由编辑和优化 AI 生成的内容，再由你手动发布。
+- 🌐 网站: https://hootool.ai
+- 🐦 X: https://x.com/hootoolforai
+- 👤 Reddit: https://www.reddit.com/user/Just_Fox9699/
 
-### 📊  Reddit 社区洞察
+## 📄 许可证
 
-#####  深入了解不同 Reddit 社区的用户偏好和互动规律。
+Riffara 是开源项目，采用 **GNU Affero General Public License v3.0（AGPL-3.0）** 许可。
 
-- 分析社区用户偏好和讨论趋势。
-- 发现更合适的内容发布时间。
-- 了解不同社区受欢迎的内容形式。
-- 获取社区参与策略参考。
-- 帮助你制定更有效的 Reddit 运营和营销策略。
-
-### 📡 Reddit 商机雷达与潜在客户发现
-
-##### 商机雷达根据你的产品和兴趣，帮助你发现相关 Reddit 帖子，寻找正在讨论相关问题、需求和解决方案的用户。
-
-- 自动发现与你的产品相关的 Reddit 讨论。
-- 根据产品或业务领域匹配潜在客户。
-- 识别具有商业价值的帖子和讨论。
-- 减少手动搜索 Reddit 的时间。
-- 帮助你找到自然介绍产品、参与讨论的机会。
-
-### 🌱 账号成长计划（Account Sapling）— 新手账号引导
-
-##### 通过循序渐进的引导计划，帮助 Reddit 新用户熟悉社区参与方式。
-
-- 提供引导式 Reddit 账号成长计划。
-- 帮助新用户逐步熟悉 Reddit 社区。
-- 学习 Subreddit 规则和发帖规范。
-- 培养自然、合理的社区参与习惯。
-- 降低因不熟悉 Reddit 规则而产生的操作风险。
-
-### 🌐 即时翻译（Instant Translation）
-
-- 直接翻译 Reddit 帖子。
-- 无需离开 Reddit 即可翻译评论。
-- 更轻松地浏览和参与国际社区讨论.
-
-
-### 🛡️ 广告屏蔽（Ad Shield）— 更清爽的 Reddit 浏览体验
-
-##### 减少 Reddit 浏览过程中的广告干扰。
-
-- 隐藏推广帖子。
-- 隐藏评论区广告。
-- 隐藏侧边栏推广内容。
-- 打造更清爽的 Reddit 浏览体验。
-
-
-
-# 安装
-
-## 本地安装
-
-预构建发布版本请见：
-
-https://hootool.ai/manual-chrome-extension
-
-## Chrome 浏览器安装
-
-Chrome 应用市场 ： https://chromewebstore.google.com/detail/riffara-reddit-lead-finde/ejjngiiicbedneplnddddcbaohngdmlk
-
-点击"添加至Chrome"按钮安装。
-
----
-
-## Firefox 浏览器安装
-
-Firefox 应用市场 ： https://addons.mozilla.org/zh-CN/firefox/addon/riffara/
-
-点击"添加"按钮安装。
-
----
-
-## Edge 浏览器安装
-
-Edge 应用市场 ： https://microsoftedge.microsoft.com/addons/detail/redditmate-your-everyday/gilehaefodpmijiefkikhgnebnchedco
-
-点击"添加"按钮安装。
-
----
-
-# 社区
-
-网站地址 ： https://hootool.ai
-
-Reddit ： https://www.reddit.com/user/Just_Fox9699/
-
-X 留言：https://x.com/hootoolforai
+更多信息请查看本仓库中的许可证文件。

@@ -98,7 +98,3 @@ Riffara está diseñado para ayudarte a utilizar Reddit de forma más consciente
 Riffara es un proyecto de código abierto publicado bajo la **GNU Affero General Public License v3.0 (AGPL-3.0)**.
 
 Consulta el archivo de licencia de este repositorio para obtener más información.
-
----
-
-**Riffara: descubre oportunidades, participa en conversaciones y crece con Reddit de forma más inteligente.**
