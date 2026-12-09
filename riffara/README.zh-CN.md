@@ -13,7 +13,7 @@
 ### 发现 Reddit 商机，轻松融入Reddit社区
 [Riffara](https://hootool.ai/riffara) 一款专为**Reddit 用户打造的智能浏览器扩展**,提供原生流畅的社区辅助体验。
 
-<video src="https://github.com/hootrix-ai/product/raw/main/riffara/videos/riffara_main.mp4" width="100%" controls></video>
+https://github.com/user-attachments/assets/dbea6807-7553-4bd2-9e4a-f569cdb17790
 
 ## Riffara 是什么？
 一款专为 Reddit 用户打造的智能浏览器扩展，提供原生流畅的社区辅助体验。
